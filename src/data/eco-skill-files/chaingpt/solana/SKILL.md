@@ -4,7 +4,7 @@ description: Solana signing foundation — build unsigned native SOL and SPL tok
 ---
 
 <!--
-  Mirror of https://github.com/ChainGPT-org/chaingpt-claude-skill/blob/2a00dcb642334318d93f516575288e8472333512/skills/solana/SKILL.md hosted by kit.superteam.codes.
+  Mirror of https://github.com/ChainGPT-org/chaingpt-claude-skill/blob/075b93ccbd3d9c4634ba32cfdd3e9be9aa995a6f/skills/solana/SKILL.md hosted by kit.superteam.codes.
   Relative links were rewritten to GitHub URLs pinned to the mirrored commit —
   companion files are not hosted here; the upstream repo is the source of truth.
 -->

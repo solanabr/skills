@@ -4,7 +4,7 @@ description: Build and debug MagicBlock apps on Solana. Covers Ephemeral Rollups
 ---
 
 <!--
-  Mirror of https://github.com/magicblock-labs/magicblock-dev-skill/blob/b2ad58416a341f3de57f4a4f61527fa12027f419/skill/SKILL.md hosted by kit.superteam.codes.
+  Mirror of https://github.com/magicblock-labs/magicblock-dev-skill/blob/88f6719372399622cdb0af2dda578bdd6a9fd01f/skill/SKILL.md hosted by kit.superteam.codes.
   Relative links were rewritten to GitHub URLs pinned to the mirrored commit —
   companion files are not hosted here; the upstream repo is the source of truth.
 -->
@@ -37,7 +37,7 @@ application authorization rule.
 `delegate_account_with_actions`. The Delegation Program stores them in the delegation record; the
 validator runs them on the ER after cloning. Base-layer delegation success does not prove that the
 action ran. For public or encrypted payloads, signer handling, and recovery, read
-[delegation-actions.md](https://github.com/magicblock-labs/magicblock-dev-skill/blob/b2ad58416a341f3de57f4a4f61527fa12027f419/skill/references/delegation-actions.md). These are distinct from post-commit
+[delegation-actions.md](https://github.com/magicblock-labs/magicblock-dev-skill/blob/88f6719372399622cdb0af2dda578bdd6a9fd01f/skill/references/delegation-actions.md). These are distinct from post-commit
 Magic Actions, which run on the base layer.
 
 **Delegation debugging invariant**: a properly delegated account looks owned by
@@ -49,7 +49,7 @@ With the SDK `0.18.x` pin (and 0.17.x), use **MagicIntentBundleBuilder** to
 schedule commit and commit-and-undelegate intents. Do not use the deprecated
 free functions `commit_accounts` and `commit_and_undelegate_accounts`.
 
-**Private Ephemeral Rollups (PER)** gate a delegated account inside a TEE-backed validator with an ER-local `EphemeralPermission`. Delegate only the data account on the base layer, then create, update, and close its permission on the ER with `CreateEphemeralPermissionCpi`, `UpdateEphemeralPermissionCpi`, and `CloseEphemeralPermissionCpi`. For new code, do not create or delegate a separate base-layer permission account. That is application guidance, not a protocol rule: the legacy v1 base-layer permission path still works (see [delegation.md](https://github.com/magicblock-labs/magicblock-dev-skill/blob/b2ad58416a341f3de57f4a4f61527fa12027f419/skill/references/delegation.md#private-ephemeral-rollups-per-er-local-permissions)).
+**Private Ephemeral Rollups (PER)** gate a delegated account inside a TEE-backed validator with an ER-local `EphemeralPermission`. Delegate only the data account on the base layer, then create, update, and close its permission on the ER with `CreateEphemeralPermissionCpi`, `UpdateEphemeralPermissionCpi`, and `CloseEphemeralPermissionCpi`. For new code, do not create or delegate a separate base-layer permission account. That is application guidance, not a protocol rule: the legacy v1 base-layer permission path still works (see [delegation.md](https://github.com/magicblock-labs/magicblock-dev-skill/blob/88f6719372399622cdb0af2dda578bdd6a9fd01f/skill/references/delegation.md#private-ephemeral-rollups-per-er-local-permissions)).
 
 **Magic Actions** are base-layer instructions scheduled inside an ER transaction via
 `MagicIntentBundleBuilder.add_post_commit_actions(...)`. Each attempted base-layer transaction applies
@@ -71,7 +71,7 @@ payer and validator-scoped `magic_fee_vault`, commit 26 onward debits `1_000_000
 committed account on the live validators (`8886db2`; the `v1.1.1` tag charged `100_000`). The live
 validators refuse to commit an account larger than 10,240 bytes, so do not delegate accounts you will
 need to commit above that size. Read
-[fees-and-commit-economics.md](https://github.com/magicblock-labs/magicblock-dev-skill/blob/b2ad58416a341f3de57f4a4f61527fa12027f419/skill/references/fees-and-commit-economics.md) first for fee, refund,
+[fees-and-commit-economics.md](https://github.com/magicblock-labs/magicblock-dev-skill/blob/88f6719372399622cdb0af2dda578bdd6a9fd01f/skill/references/fees-and-commit-economics.md) first for fee, refund,
 sponsorship, cost-estimation, or fee-payer funding questions.
 
 **Lamports top-up**: when a delegated account (e.g. a delegated fee payer) needs more lamports on the ER side, use `lamportsDelegatedTransferIx` from the SDK. The transaction is submitted on **base layer** — the Ephemeral SPL Token program creates a single-use lamports PDA, funds it, and delegates it so the ER credits the destination.
@@ -83,7 +83,7 @@ direct-program model, contracts use `ephemeral-spl-api` and explicitly work with
 PDAs; do not apply the canonical-ATA model to that raw surface. Private base→ephemeral transfers now
 credit an ER-only **Magic ATA** (TS SDK ≥ 0.17.1). Before you promise that an eSPL feature works on
 a cluster, check the devnet/mainnet deployment table in
-[ephemeral-spl-token.md](https://github.com/magicblock-labs/magicblock-dev-skill/blob/b2ad58416a341f3de57f4a4f61527fa12027f419/skill/references/ephemeral-spl-token.md#deployment-status).
+[ephemeral-spl-token.md](https://github.com/magicblock-labs/magicblock-dev-skill/blob/88f6719372399622cdb0af2dda578bdd6a9fd01f/skill/references/ephemeral-spl-token.md#deployment-status).
 
 **Pricing Oracle** republishes Pyth Lazer feeds into accounts updated on the ER. Read them on the
 ER only: the base-layer copies are delegated and stale (mainnet SOL/USD was 462 days old on
@@ -91,7 +91,7 @@ ER only: the base-layer copies are delegated and stale (mainnet SOL/USD was 462 
 Feeds are `PriceUpdateV3` accounts owned by `PriCems…`; `Account<PriceUpdateV2>` rejects them. A safe
 integration verifies the feed account and owner, upstream publish-time freshness, value domain,
 checked arithmetic, and user price bounds; successful deserialization alone is not price validation.
-See [pricing-oracle.md](https://github.com/magicblock-labs/magicblock-dev-skill/blob/b2ad58416a341f3de57f4a4f61527fa12027f419/skill/references/pricing-oracle.md).
+See [pricing-oracle.md](https://github.com/magicblock-labs/magicblock-dev-skill/blob/88f6719372399622cdb0af2dda578bdd6a9fd01f/skill/references/pricing-oracle.md).
 
 **Session Keys** authorize a temporary signer for constrained application actions. Session validity is
 separate from SPL token authority: token spending also requires an explicit, bounded token delegate
@@ -127,7 +127,7 @@ Use Anchor with `ephemeral-rollups-sdk`; native and Pinocchio are also supported
   `ephemeral-vrf-sdk` dependency. In 0.17, `create_request_randomness_ix` is the scoped request
   (0.16 called it `create_request_scoped_randomness_ix`); 0.18 deprecates it in favour of
   `create_request_randomness_ix_const`. On 0.20.0, `#[vrf]` does not compile. See
-  [vrf.md](https://github.com/magicblock-labs/magicblock-dev-skill/blob/b2ad58416a341f3de57f4a4f61527fa12027f419/skill/references/vrf.md).
+  [vrf.md](https://github.com/magicblock-labs/magicblock-dev-skill/blob/88f6719372399622cdb0af2dda578bdd6a9fd01f/skill/references/vrf.md).
 
 **Non-Anchor programs:** use the
 `ephemeral-rollups-pinocchio` crate (delegation, commit, and VRF have Pinocchio equivalents). The
@@ -136,24 +136,28 @@ the target program is native rather than Anchor.
 
 Versions in this skill are known-good snapshots or compatibility markers. Before changing dependencies,
 inspect the target repository's manifests, toolchain files, lockfiles, and relevant upstream sources.
-See [resources.md](https://github.com/magicblock-labs/magicblock-dev-skill/blob/b2ad58416a341f3de57f4a4f61527fa12027f419/skill/references/resources.md) for the dated snapshot and source links.
+See [resources.md](https://github.com/magicblock-labs/magicblock-dev-skill/blob/88f6719372399622cdb0af2dda578bdd6a9fd01f/skill/references/resources.md) for the dated snapshot and source links.
 
-**Validators (checked 2026-11-19).** Validator 2.0 is released: `v2.0.2` is the GitHub Latest
-release and npm `latest` is `2.0.1`. Only devnet-us runs it (`getVersion` reports `core 2.0.0`,
-commit `9456c18`), and the devnet router can place delegations there. The other public and TEE ERs
-report `magicblock-core 1.1.1` but run V1 branch head `8886db2`, not the `v1.1.1` tag. `8886db2`
-differs from the tag in the fee-vault commit fee and in the no-vault limit on `commit_finalize`; see
-[fees-and-commit-economics.md](https://github.com/magicblock-labs/magicblock-dev-skill/blob/b2ad58416a341f3de57f4a4f61527fa12027f419/skill/references/fees-and-commit-economics.md). 2.0 moves scheduled tasks to
-Hydra and changes the commit receipt log ([cranks.md](https://github.com/magicblock-labs/magicblock-dev-skill/blob/b2ad58416a341f3de57f4a4f61527fa12027f419/skill/references/cranks.md),
-[delegation.md](https://github.com/magicblock-labs/magicblock-dev-skill/blob/b2ad58416a341f3de57f4a4f61527fa12027f419/skill/references/delegation.md)). Check `getVersion` on the target ER before relying on
-either behavior: 2.0 reports `core`, 1.x reports `magicblock-core`.
+**Validators (checked 2026-11-24).** Validator 2.0 is released: `v2.0.4` is the GitHub Latest
+release and npm `latest` is `2.0.3`. The devnet regional ERs run it: devnet-us, devnet-eu, and
+devnet-as report `core 2.0.4` (commit `c168204`, the `v2.0.4` tag). devnet-tee and every mainnet ER
+(as, as-tyo, eu, sa, us, mainnet-tee) report `magicblock-core 1.1.1` but run V1 branch head
+`8886db2`, not the `v1.1.1` tag. `8886db2` differs from the tag in the fee-vault commit fee and in
+the no-vault limit on `commit_finalize`; see
+[fees-and-commit-economics.md](https://github.com/magicblock-labs/magicblock-dev-skill/blob/88f6719372399622cdb0af2dda578bdd6a9fd01f/skill/references/fees-and-commit-economics.md). 2.0 moves scheduled tasks to
+Hydra and changes the commit receipt log ([cranks.md](https://github.com/magicblock-labs/magicblock-dev-skill/blob/88f6719372399622cdb0af2dda578bdd6a9fd01f/skill/references/cranks.md),
+[delegation.md](https://github.com/magicblock-labs/magicblock-dev-skill/blob/88f6719372399622cdb0af2dda578bdd6a9fd01f/skill/references/delegation.md)). This skill's 2.0 behavior was verified on `v2.0.0`
+(`9456c18`); v2.0.1 through v2.0.4 change no scheduling, intent, or fee code. Check `getVersion` on
+the target ER before relying on either behavior: 2.0 reports `core`, 1.x reports `magicblock-core`.
 
-**SDK lines.** Pin `ephemeral-rollups-sdk` (Rust) and `@magicblock-labs/ephemeral-rollups-sdk` (npm,
-dist-tag `legacy`) to `0.18.x` for the public ERs; it supports validator 1.x and 2.0. `0.20.x` is the
-2.0 line (anchor-lang ≥ 1.2.2, no `anchor-compat`, kit `^8`); use it only against 2.0 endpoints. Its
+**SDK lines.** `0.18.x` of `ephemeral-rollups-sdk` (Rust) and `@magicblock-labs/ephemeral-rollups-sdk`
+(npm dist-tag `legacy`) supports validator 1.x and 2.0. Pin it for mainnet and the TEE ERs, for an
+app that uses both 1.x and 2.0 ERs, or to keep older Anchor dependencies. `0.20.x` (npm `latest`) is
+the 2.0 line (anchor-lang ≥ 1.2.2, no `anchor-compat`, kit `^8`); use it for new integrations that
+only target 2.0 ERs, which today means the devnet regional ERs. Its
 Rust `#[vrf]` fails to compile (`E0433` `slot_hashes`), and its TS `GetCommitmentSignature` throws on
 v1 logs. 0.17.x's `GetCommitmentSignature` throws on v2 logs. `cargo add` without a version and npm
-`@latest` resolve to 0.20. See [resources.md](https://github.com/magicblock-labs/magicblock-dev-skill/blob/b2ad58416a341f3de57f4a4f61527fa12027f419/skill/references/resources.md#sdk-lines).
+`@latest` resolve to 0.20. See [resources.md](https://github.com/magicblock-labs/magicblock-dev-skill/blob/88f6719372399622cdb0af2dda578bdd6a9fd01f/skill/references/resources.md#sdk-lines).
 
 ### Connections
 
@@ -175,7 +179,7 @@ v1 logs. 0.17.x's `GetCommitmentSignature` throws on v2 logs. `cargo add` withou
 ### 0. Plan architecture when the design is not fixed
 
 For a new application, integration design, migration, or implementation plan, read
-[architecture-planning.md](https://github.com/magicblock-labs/magicblock-dev-skill/blob/b2ad58416a341f3de57f4a4f61527fa12027f419/skill/references/architecture-planning.md) before writing code. Decide whether MagicBlock
+[architecture-planning.md](https://github.com/magicblock-labs/magicblock-dev-skill/blob/88f6719372399622cdb0af2dda578bdd6a9fd01f/skill/references/architecture-planning.md) before writing code. Decide whether MagicBlock
 is needed, select the smallest product set, map accounts and transaction routing, define settlement
 and recovery, and choose validation environments. Ask at most three material questions per round;
 otherwise proceed with explicit assumptions.
@@ -219,11 +223,11 @@ For each implementation, record:
 - For asynchronous flows, the difference between acceptance/scheduling and completion, plus observation,
   idempotency, timeout, retry, refund, and reconciliation
 
-For security-sensitive designs, reviews, and implementations, read [security.md](https://github.com/magicblock-labs/magicblock-dev-skill/blob/b2ad58416a341f3de57f4a4f61527fa12027f419/skill/references/security.md). Separate
+For security-sensitive designs, reviews, and implementations, read [security.md](https://github.com/magicblock-labs/magicblock-dev-skill/blob/88f6719372399622cdb0af2dda578bdd6a9fd01f/skill/references/security.md). Separate
 protocol guarantees from required integration validation, application policy, and ordinary Solana
 security. Do not present an application recommendation as a MagicBlock protocol guarantee. In a
 review, report each finding with its runtime, product state, label, source, consequence, and test,
-using the template in [security.md#review-output](https://github.com/magicblock-labs/magicblock-dev-skill/blob/b2ad58416a341f3de57f4a4f61527fa12027f419/skill/references/security.md#review-output).
+using the template in [security.md#review-output](https://github.com/magicblock-labs/magicblock-dev-skill/blob/88f6719372399622cdb0af2dda578bdd6a9fd01f/skill/references/security.md#review-output).
 
 ### 4. Debug live delegation/routing failures
 
@@ -235,7 +239,12 @@ For `InvalidWritableAccount`, missing private balances, validator mismatch, or
 - Treat base ownership by the delegation program as expected for a delegated account.
 - Base-layer settlement transactions are v1 transactions: fetch them with
   `maxSupportedTransactionVersion: 1`.
-- See [debugging.md](https://github.com/magicblock-labs/magicblock-dev-skill/blob/b2ad58416a341f3de57f4a4f61527fa12027f419/skill/references/debugging.md) for the full runbook.
+- "Commit tracking stopped working": if `GetCommitmentSignature` throws
+  `ScheduledCommitSent signature not found` on a 2.0 ER or
+  `Settlement outbox address not found in scheduling logs` on a 1.x ER, the TS SDK line does not
+  match the ER's validator version (0.18.x reads 1.x and 2.0, 0.20.x only 2.0, 0.17.x only 1.x).
+  Its other errors, such as multiple intents in one transaction, need a different fix.
+- See [debugging.md](https://github.com/magicblock-labs/magicblock-dev-skill/blob/88f6719372399622cdb0af2dda578bdd6a9fd01f/skill/references/debugging.md) for the full runbook.
 
 ### 5. Diagnose possible service-side failures
 
@@ -253,14 +262,14 @@ For unexpected RPC, routing, oracle, or transaction errors that could be service
 
 ### 6. Add appropriate features
 
-- Cranks for recurring automated transactions (SDK `crank` feature; see [cranks.md](https://github.com/magicblock-labs/magicblock-dev-skill/blob/b2ad58416a341f3de57f4a4f61527fa12027f419/skill/references/cranks.md) for Hydra and validator 2.0 changes)
+- Cranks for recurring automated transactions (SDK `crank` feature; see [cranks.md](https://github.com/magicblock-labs/magicblock-dev-skill/blob/88f6719372399622cdb0af2dda578bdd6a9fd01f/skill/references/cranks.md) for Hydra and validator 2.0 changes)
 - VRF for verifiable randomness in games/lotteries
 - Private payments API for private transfers and swaps
 - Pricing Oracle for verified external market data
 - Session Keys for repeated low-friction user actions
 - Ephemeral Accounts for temporary state that is explicitly allowed to disappear
 
-When combining products, read [composition-patterns.md](https://github.com/magicblock-labs/magicblock-dev-skill/blob/b2ad58416a341f3de57f4a4f61527fa12027f419/skill/references/composition-patterns.md) and keep authority,
+When combining products, read [composition-patterns.md](https://github.com/magicblock-labs/magicblock-dev-skill/blob/88f6719372399622cdb0af2dda578bdd6a9fd01f/skill/references/composition-patterns.md) and keep authority,
 token control, oracle validity, ER execution, base settlement, and asynchronous completion as separate
 guarantees.
 
@@ -273,25 +282,25 @@ When you implement changes, provide:
 
 ## Progressive disclosure (read when needed)
 
-- Architecture planning, output templates, and validation-environment selection: [architecture-planning.md](https://github.com/magicblock-labs/magicblock-dev-skill/blob/b2ad58416a341f3de57f4a4f61527fa12027f419/skill/references/architecture-planning.md)
-- Cross-product selection and boundary design: [composition-patterns.md](https://github.com/magicblock-labs/magicblock-dev-skill/blob/b2ad58416a341f3de57f4a4f61527fa12027f419/skill/references/composition-patterns.md)
-- MagicBlock-specific security boundaries and source standards: [security.md](https://github.com/magicblock-labs/magicblock-dev-skill/blob/b2ad58416a341f3de57f4a4f61527fa12027f419/skill/references/security.md)
-- Debugging ER/delegation failures: [debugging.md](https://github.com/magicblock-labs/magicblock-dev-skill/blob/b2ad58416a341f3de57f4a4f61527fa12027f419/skill/references/debugging.md)
-- Core delegation patterns: [delegation.md](https://github.com/magicblock-labs/magicblock-dev-skill/blob/b2ad58416a341f3de57f4a4f61527fa12027f419/skill/references/delegation.md)
-- Post-delegation ER actions, including private payloads: [delegation-actions.md](https://github.com/magicblock-labs/magicblock-dev-skill/blob/b2ad58416a341f3de57f4a4f61527fa12027f419/skill/references/delegation-actions.md)
-- Fees, commit limits, delegation refunds, action charges, and fee-vault economics: [fees-and-commit-economics.md](https://github.com/magicblock-labs/magicblock-dev-skill/blob/b2ad58416a341f3de57f4a4f61527fa12027f419/skill/references/fees-and-commit-economics.md)
-- Ephemeral Accounts (ER-only temporary state): [ephemeral-accounts.md](https://github.com/magicblock-labs/magicblock-dev-skill/blob/b2ad58416a341f3de57f4a4f61527fa12027f419/skill/references/ephemeral-accounts.md)
-- Magic Actions (post-commit base-layer instructions): [magic-actions.md](https://github.com/magicblock-labs/magicblock-dev-skill/blob/b2ad58416a341f3de57f4a4f61527fa12027f419/skill/references/magic-actions.md)
-- Topping up a delegated account with lamports: [lamports-topup.md](https://github.com/magicblock-labs/magicblock-dev-skill/blob/b2ad58416a341f3de57f4a4f61527fa12027f419/skill/references/lamports-topup.md)
-- Ephemeral SPL Token lifecycle (deposit, transfer, app-program CPI, undelegate, withdraw, Magic ATAs, devnet/mainnet deployment status): [ephemeral-spl-token.md](https://github.com/magicblock-labs/magicblock-dev-skill/blob/b2ad58416a341f3de57f4a4f61527fa12027f419/skill/references/ephemeral-spl-token.md)
-- TypeScript frontend setup: [typescript-setup.md](https://github.com/magicblock-labs/magicblock-dev-skill/blob/b2ad58416a341f3de57f4a4f61527fa12027f419/skill/references/typescript-setup.md)
-- Cranks (scheduled tasks): [cranks.md](https://github.com/magicblock-labs/magicblock-dev-skill/blob/b2ad58416a341f3de57f4a4f61527fa12027f419/skill/references/cranks.md)
-- VRF (randomness): [vrf.md](https://github.com/magicblock-labs/magicblock-dev-skill/blob/b2ad58416a341f3de57f4a4f61527fa12027f419/skill/references/vrf.md)
-- Pricing Oracle (feed identity, freshness, and safe consumption): [pricing-oracle.md](https://github.com/magicblock-labs/magicblock-dev-skill/blob/b2ad58416a341f3de57f4a4f61527fa12027f419/skill/references/pricing-oracle.md)
-- Session Keys (scoped temporary authority): [session-keys.md](https://github.com/magicblock-labs/magicblock-dev-skill/blob/b2ad58416a341f3de57f4a4f61527fa12027f419/skill/references/session-keys.md)
-- Private Payments API (incl. gasless, x402/MPP merchant checkouts, live-feature status): [private-payments.md](https://github.com/magicblock-labs/magicblock-dev-skill/blob/b2ad58416a341f3de57f4a4f61527fa12027f419/skill/references/private-payments.md)
-- Local development, in-process MagicSVM tests (ER lifecycle, cranks, VRF callbacks), and environment-specific validation: [local-development.md](https://github.com/magicblock-labs/magicblock-dev-skill/blob/b2ad58416a341f3de57f4a4f61527fa12027f419/skill/references/local-development.md)
-- Reference links & versions: [resources.md](https://github.com/magicblock-labs/magicblock-dev-skill/blob/b2ad58416a341f3de57f4a4f61527fa12027f419/skill/references/resources.md)
+- Architecture planning, output templates, and validation-environment selection: [architecture-planning.md](https://github.com/magicblock-labs/magicblock-dev-skill/blob/88f6719372399622cdb0af2dda578bdd6a9fd01f/skill/references/architecture-planning.md)
+- Cross-product selection and boundary design: [composition-patterns.md](https://github.com/magicblock-labs/magicblock-dev-skill/blob/88f6719372399622cdb0af2dda578bdd6a9fd01f/skill/references/composition-patterns.md)
+- MagicBlock-specific security boundaries and source standards: [security.md](https://github.com/magicblock-labs/magicblock-dev-skill/blob/88f6719372399622cdb0af2dda578bdd6a9fd01f/skill/references/security.md)
+- Debugging ER/delegation failures: [debugging.md](https://github.com/magicblock-labs/magicblock-dev-skill/blob/88f6719372399622cdb0af2dda578bdd6a9fd01f/skill/references/debugging.md)
+- Core delegation patterns: [delegation.md](https://github.com/magicblock-labs/magicblock-dev-skill/blob/88f6719372399622cdb0af2dda578bdd6a9fd01f/skill/references/delegation.md)
+- Post-delegation ER actions, including private payloads: [delegation-actions.md](https://github.com/magicblock-labs/magicblock-dev-skill/blob/88f6719372399622cdb0af2dda578bdd6a9fd01f/skill/references/delegation-actions.md)
+- Fees, commit limits, delegation refunds, action charges, and fee-vault economics: [fees-and-commit-economics.md](https://github.com/magicblock-labs/magicblock-dev-skill/blob/88f6719372399622cdb0af2dda578bdd6a9fd01f/skill/references/fees-and-commit-economics.md)
+- Ephemeral Accounts (ER-only temporary state): [ephemeral-accounts.md](https://github.com/magicblock-labs/magicblock-dev-skill/blob/88f6719372399622cdb0af2dda578bdd6a9fd01f/skill/references/ephemeral-accounts.md)
+- Magic Actions (post-commit base-layer instructions): [magic-actions.md](https://github.com/magicblock-labs/magicblock-dev-skill/blob/88f6719372399622cdb0af2dda578bdd6a9fd01f/skill/references/magic-actions.md)
+- Topping up a delegated account with lamports: [lamports-topup.md](https://github.com/magicblock-labs/magicblock-dev-skill/blob/88f6719372399622cdb0af2dda578bdd6a9fd01f/skill/references/lamports-topup.md)
+- Ephemeral SPL Token lifecycle (deposit, transfer, app-program CPI, undelegate, withdraw, Magic ATAs, devnet/mainnet deployment status): [ephemeral-spl-token.md](https://github.com/magicblock-labs/magicblock-dev-skill/blob/88f6719372399622cdb0af2dda578bdd6a9fd01f/skill/references/ephemeral-spl-token.md)
+- TypeScript frontend setup: [typescript-setup.md](https://github.com/magicblock-labs/magicblock-dev-skill/blob/88f6719372399622cdb0af2dda578bdd6a9fd01f/skill/references/typescript-setup.md)
+- Cranks (scheduled tasks): [cranks.md](https://github.com/magicblock-labs/magicblock-dev-skill/blob/88f6719372399622cdb0af2dda578bdd6a9fd01f/skill/references/cranks.md)
+- VRF (randomness): [vrf.md](https://github.com/magicblock-labs/magicblock-dev-skill/blob/88f6719372399622cdb0af2dda578bdd6a9fd01f/skill/references/vrf.md)
+- Pricing Oracle (feed identity, freshness, and safe consumption): [pricing-oracle.md](https://github.com/magicblock-labs/magicblock-dev-skill/blob/88f6719372399622cdb0af2dda578bdd6a9fd01f/skill/references/pricing-oracle.md)
+- Session Keys (scoped temporary authority): [session-keys.md](https://github.com/magicblock-labs/magicblock-dev-skill/blob/88f6719372399622cdb0af2dda578bdd6a9fd01f/skill/references/session-keys.md)
+- Private Payments API (incl. gasless, x402/MPP merchant checkouts, live-feature status): [private-payments.md](https://github.com/magicblock-labs/magicblock-dev-skill/blob/88f6719372399622cdb0af2dda578bdd6a9fd01f/skill/references/private-payments.md)
+- Local development, in-process MagicSVM tests (ER lifecycle, cranks, VRF callbacks), and environment-specific validation: [local-development.md](https://github.com/magicblock-labs/magicblock-dev-skill/blob/88f6719372399622cdb0af2dda578bdd6a9fd01f/skill/references/local-development.md)
+- Reference links & versions: [resources.md](https://github.com/magicblock-labs/magicblock-dev-skill/blob/88f6719372399622cdb0af2dda578bdd6a9fd01f/skill/references/resources.md)
 
 ## Terminal Self-Heal Proposal
 

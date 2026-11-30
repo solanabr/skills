@@ -4,7 +4,7 @@ description: Build, sign, and publish an Android APK to the Solana dApp Store wi
 ---
 
 <!--
-  Mirror of https://github.com/solana-mobile/solana-mobile-dev-skill/blob/8664b5be49d16b6962129b53def20f6dfa99443d/skills/solana-mobile-publishing/SKILL.md hosted by kit.superteam.codes.
+  Mirror of https://github.com/solana-mobile/solana-mobile-dev-skill/blob/5e9958b71a0dd54904eeafc429ac176bf574108d/skills/solana-mobile-publishing/SKILL.md hosted by kit.superteam.codes.
   Relative links were rewritten to GitHub URLs pinned to the mirrored commit —
   companion files are not hosted here; the upstream repo is the source of truth.
 -->
@@ -46,7 +46,7 @@ means a compromise or loss takes out both listings at once.
 | No publisher account yet | [One-time setup](#one-time-setup) |
 | Publisher exists, shipping a release | [Build a signed APK](#build-a-signed-apk), then [Publish](#publish) |
 | Shipping an update to a live app | [Shipping an update](#shipping-an-update) |
-| Release build crashes but debug is fine | Read [references/signing.md](https://github.com/solana-mobile/solana-mobile-dev-skill/blob/8664b5be49d16b6962129b53def20f6dfa99443d/skills/solana-mobile-publishing/references/signing.md#release-only-failures) |
+| Release build crashes but debug is fine | Read [references/signing.md](https://github.com/solana-mobile/solana-mobile-dev-skill/blob/5e9958b71a0dd54904eeafc429ac176bf574108d/skills/solana-mobile-publishing/references/signing.md#release-only-failures) |
 | A publish died partway through | [Resume a failed publish](#resume-a-failed-publish) |
 | App is a wrapped web app, not React Native | [Web apps](#web-apps) |
 
@@ -77,7 +77,7 @@ should only ever be handed the path.
 
 Treat that file exactly like the release keystore: it is as permanent as the App NFT it
 controls, so it belongs in a secrets store or a password manager, never in the repository. See
-[references/signing.md](https://github.com/solana-mobile/solana-mobile-dev-skill/blob/8664b5be49d16b6962129b53def20f6dfa99443d/skills/solana-mobile-publishing/references/signing.md#create-the-keystore) for the same reasoning
+[references/signing.md](https://github.com/solana-mobile/solana-mobile-dev-skill/blob/5e9958b71a0dd54904eeafc429ac176bf574108d/skills/solana-mobile-publishing/references/signing.md#create-the-keystore) for the same reasoning
 applied to the Android key.
 
 ### Then register the publisher
@@ -127,7 +127,7 @@ any portal URL that is not local, so it is not the way to reach a hosted staging
 ## Build a signed APK
 
 Which command applies depends on who holds the keystore — the same split as
-[references/signing.md](https://github.com/solana-mobile/solana-mobile-dev-skill/blob/8664b5be49d16b6962129b53def20f6dfa99443d/skills/solana-mobile-publishing/references/signing.md#which-signing-path-applies).
+[references/signing.md](https://github.com/solana-mobile/solana-mobile-dev-skill/blob/5e9958b71a0dd54904eeafc429ac176bf574108d/skills/solana-mobile-publishing/references/signing.md#which-signing-path-applies).
 
 **EAS-managed credentials.** Build with the `dapp-store` profile, which forces an APK:
 
@@ -173,7 +173,7 @@ with no recovery path.
 variant to the *debug* keystore, so an unconfigured release APK is signed — just with the wrong
 key. `apksigner verify` passes it happily. If the printed DN is `CN=Android Debug`, the signing
 config never took effect; see
-[references/signing.md](https://github.com/solana-mobile/solana-mobile-dev-skill/blob/8664b5be49d16b6962129b53def20f6dfa99443d/skills/solana-mobile-publishing/references/signing.md#gradle-signing-config).
+[references/signing.md](https://github.com/solana-mobile/solana-mobile-dev-skill/blob/5e9958b71a0dd54904eeafc429ac176bf574108d/skills/solana-mobile-publishing/references/signing.md#gradle-signing-config).
 
 One more thing worth checking before upload: a default React Native release APK bundles every
 ABI and runs to well over 100 MB. Building for one architecture
@@ -181,7 +181,7 @@ ABI and runs to well over 100 MB. Building for one architecture
 more than half.
 
 Keystore creation, the Gradle signing config, the EAS build profile, and the failure modes that
-only appear in release builds: [references/signing.md](https://github.com/solana-mobile/solana-mobile-dev-skill/blob/8664b5be49d16b6962129b53def20f6dfa99443d/skills/solana-mobile-publishing/references/signing.md).
+only appear in release builds: [references/signing.md](https://github.com/solana-mobile/solana-mobile-dev-skill/blob/5e9958b71a0dd54904eeafc429ac176bf574108d/skills/solana-mobile-publishing/references/signing.md).
 
 ## Publish
 
@@ -321,7 +321,7 @@ Full walkthrough: https://docs.solanamobile.com/recipes/general/publishing-a-web
 
 ## Reference material
 
-- [references/signing.md](https://github.com/solana-mobile/solana-mobile-dev-skill/blob/8664b5be49d16b6962129b53def20f6dfa99443d/skills/solana-mobile-publishing/references/signing.md) — keystore creation, Gradle signing config,
+- [references/signing.md](https://github.com/solana-mobile/solana-mobile-dev-skill/blob/5e9958b71a0dd54904eeafc429ac176bf574108d/skills/solana-mobile-publishing/references/signing.md) — keystore creation, Gradle signing config,
   the EAS build profile, and release-only failures including the ProGuard footgun
 
 ## Related skills

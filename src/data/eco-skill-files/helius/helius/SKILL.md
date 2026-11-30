@@ -8,7 +8,7 @@ metadata:
 ---
 
 <!--
-  Mirror of https://github.com/helius-labs/core-ai/blob/d04035b2c78d67d23c14f6ae3b88394a87882fab/helius-skills/helius/SKILL.md hosted by kit.superteam.codes.
+  Mirror of https://github.com/helius-labs/core-ai/blob/07ecbec3b793ac9b05d3311e474242922814ca4a/helius-skills/helius/SKILL.md hosted by kit.superteam.codes.
   Relative links were rewritten to GitHub URLs pinned to the mirrored commit —
   companion files are not hosted here; the upstream repo is the source of truth.
 -->

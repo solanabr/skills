@@ -4,7 +4,7 @@ description: Resolve and display .skr domain names in Solana mobile apps, in bot
 ---
 
 <!--
-  Mirror of https://github.com/solana-mobile/solana-mobile-dev-skill/blob/8664b5be49d16b6962129b53def20f6dfa99443d/skills/seeker-domains/SKILL.md hosted by kit.superteam.codes.
+  Mirror of https://github.com/solana-mobile/solana-mobile-dev-skill/blob/5e9958b71a0dd54904eeafc429ac176bf574108d/skills/seeker-domains/SKILL.md hosted by kit.superteam.codes.
   Relative links were rewritten to GitHub URLs pinned to the mirrored commit —
   companion files are not hosted here; the upstream repo is the source of truth.
 -->
@@ -135,7 +135,7 @@ body limit, and a cache that also stores negative results. Require the RPC URL a
 list at startup rather than falling back to the public endpoint or to open CORS.
 
 Full Express and Hono implementations, plus notes for Fastify, NestJS, Koa, and Next.js
-route handlers: [references/server.md](https://github.com/solana-mobile/solana-mobile-dev-skill/blob/8664b5be49d16b6962129b53def20f6dfa99443d/skills/seeker-domains/references/server.md).
+route handlers: [references/server.md](https://github.com/solana-mobile/solana-mobile-dev-skill/blob/5e9958b71a0dd54904eeafc429ac176bf574108d/skills/seeker-domains/references/server.md).
 
 ## Client integration
 
@@ -159,7 +159,7 @@ The snippet above assumes the proxy. If you resolve directly from the app instea
 runs under Hermes once the WebCrypto polyfill is installed — call it from the same hook in place
 of `fetch`.
 
-Hook, components, and the truncation helper: [references/client.md](https://github.com/solana-mobile/solana-mobile-dev-skill/blob/8664b5be49d16b6962129b53def20f6dfa99443d/skills/seeker-domains/references/client.md).
+Hook, components, and the truncation helper: [references/client.md](https://github.com/solana-mobile/solana-mobile-dev-skill/blob/5e9958b71a0dd54904eeafc429ac176bf574108d/skills/seeker-domains/references/client.md).
 
 ### Trusting a reverse-resolved name
 
@@ -192,9 +192,9 @@ resolved address.
 
 ## Reference material
 
-- [references/server.md](https://github.com/solana-mobile/solana-mobile-dev-skill/blob/8664b5be49d16b6962129b53def20f6dfa99443d/skills/seeker-domains/references/server.md) — Express and Hono implementations, other
+- [references/server.md](https://github.com/solana-mobile/solana-mobile-dev-skill/blob/5e9958b71a0dd54904eeafc429ac176bf574108d/skills/seeker-domains/references/server.md) — Express and Hono implementations, other
   frameworks, validation and error handling
-- [references/client.md](https://github.com/solana-mobile/solana-mobile-dev-skill/blob/8664b5be49d16b6962129b53def20f6dfa99443d/skills/seeker-domains/references/client.md) — resolution hook, display components,
+- [references/client.md](https://github.com/solana-mobile/solana-mobile-dev-skill/blob/5e9958b71a0dd54904eeafc429ac176bf574108d/skills/seeker-domains/references/client.md) — resolution hook, display components,
   emulator networking
 
 ## Related skills

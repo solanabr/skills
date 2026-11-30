@@ -4,7 +4,7 @@ description: Scaffold, configure, and troubleshoot Solana Mobile apps for Androi
 ---
 
 <!--
-  Mirror of https://github.com/solana-mobile/solana-mobile-dev-skill/blob/8664b5be49d16b6962129b53def20f6dfa99443d/skills/solana-mobile/SKILL.md hosted by kit.superteam.codes.
+  Mirror of https://github.com/solana-mobile/solana-mobile-dev-skill/blob/5e9958b71a0dd54904eeafc429ac176bf574108d/skills/solana-mobile/SKILL.md hosted by kit.superteam.codes.
   Relative links were rewritten to GitHub URLs pinned to the mirrored commit —
   companion files are not hosted here; the upstream repo is the source of truth.
 -->
@@ -36,7 +36,7 @@ reuse an older cached version.
 | `templates` | Maintaining a template repository — template authors only |
 | `webshell` | Wrapping an existing web app in an Android WebView shell |
 
-Every flag of every command: [references/cli.md](https://github.com/solana-mobile/solana-mobile-dev-skill/blob/8664b5be49d16b6962129b53def20f6dfa99443d/skills/solana-mobile/references/cli.md). Do not guess at flags —
+Every flag of every command: [references/cli.md](https://github.com/solana-mobile/solana-mobile-dev-skill/blob/5e9958b71a0dd54904eeafc429ac176bf574108d/skills/solana-mobile/references/cli.md). Do not guess at flags —
 the CLI ships its own help, and `--help` on any command is authoritative.
 
 ## Non-negotiable constraint
@@ -53,7 +53,7 @@ Android is the only platform with wallet support. iOS builds run, but no MWA.
 | Situation | Do this |
 | --- | --- |
 | No project yet | [Create a new project](#create-a-new-project) |
-| Existing Expo app, no Solana | Read [references/add-to-existing-app.md](https://github.com/solana-mobile/solana-mobile-dev-skill/blob/8664b5be49d16b6962129b53def20f6dfa99443d/skills/solana-mobile/references/add-to-existing-app.md) |
+| Existing Expo app, no Solana | Read [references/add-to-existing-app.md](https://github.com/solana-mobile/solana-mobile-dev-skill/blob/5e9958b71a0dd54904eeafc429ac176bf574108d/skills/solana-mobile/references/add-to-existing-app.md) |
 | Project exists, build or toolchain broken | [Check the environment](#check-the-environment) |
 | Project exists, needs wallet features | Use the `solana-mobile-wallet` skill |
 | Wallet connect or signing needs testing | [Test a wallet without an app](#test-a-wallet-without-an-app) |
@@ -85,8 +85,9 @@ Useful flags:
 
 ### Choosing a template
 
-Templates come in two families. **Pick an `expo-kit-*` template.** `@solana/kit` is the current
-Solana client library, and these are the templates the CLI maintains most actively.
+Templates come in two families. **Pick an `expo-kit-*` template**, or
+`sample-expo-kit-privy` for Privy auth. `@solana/kit` is the current Solana client library, and
+these are the templates the CLI maintains most actively.
 
 Reach for `expo-web3js-*` only when the user is deliberately continuing an existing
 `@solana/web3.js` codebase, or asks for it by name. If they ask without a reason, say kit is the
@@ -101,7 +102,7 @@ reading even when building on a different template.
 | `expo-kit-wallet` | Kit + MWA + Uniwind | **Best default.** Wallet connect, sign, send already wired |
 | `expo-kit-minimal` | Kit | Bare starting point, no UI kit |
 | `expo-kit-uniwind` | Kit + Uniwind | Tailwind-style styling, no wallet yet |
-| `expo-kit-privy` | Kit + Privy + Uniwind | Privy auth instead of, or alongside, MWA |
+| `sample-expo-kit-privy` | Kit + Privy + Uniwind | Privy auth instead of, or alongside, MWA |
 | `expo-web3js-wallet` | web3.js + MWA | Legacy wallet app |
 | `expo-web3js-paper` | web3.js + RN Paper | Legacy, Material UI |
 | `expo-web3js-minimal` | web3.js | Legacy bare starting point |
@@ -234,11 +235,11 @@ installed — `device install fakewallet` if there is none.
 
 ## Reference material
 
-- [references/cli.md](https://github.com/solana-mobile/solana-mobile-dev-skill/blob/8664b5be49d16b6962129b53def20f6dfa99443d/skills/solana-mobile/references/cli.md) — every `solana-mobile` command and flag, including
+- [references/cli.md](https://github.com/solana-mobile/solana-mobile-dev-skill/blob/5e9958b71a0dd54904eeafc429ac176bf574108d/skills/solana-mobile/references/cli.md) — every `solana-mobile` command and flag, including
   `templates` and `webshell`
-- [references/add-to-existing-app.md](https://github.com/solana-mobile/solana-mobile-dev-skill/blob/8664b5be49d16b6962129b53def20f6dfa99443d/skills/solana-mobile/references/add-to-existing-app.md) — wiring Solana
+- [references/add-to-existing-app.md](https://github.com/solana-mobile/solana-mobile-dev-skill/blob/5e9958b71a0dd54904eeafc429ac176bf574108d/skills/solana-mobile/references/add-to-existing-app.md) — wiring Solana
   into an Expo app that already exists: crypto polyfill, providers, dependencies
-- [references/troubleshooting.md](https://github.com/solana-mobile/solana-mobile-dev-skill/blob/8664b5be49d16b6962129b53def20f6dfa99443d/skills/solana-mobile/references/troubleshooting.md) — build, polyfill, and
+- [references/troubleshooting.md](https://github.com/solana-mobile/solana-mobile-dev-skill/blob/5e9958b71a0dd54904eeafc429ac176bf574108d/skills/solana-mobile/references/troubleshooting.md) — build, polyfill, and
   emulator failures with known causes
 
 ## Related skills

@@ -359,12 +359,13 @@
         }
       ],
       "stars": 67,
-      "pushedAt": "2026-11-16",
+      "pushedAt": "2026-12-03",
       "license": "MIT",
       "description": "Claude Code / agentic security skill for Solana programs and software. Full audit-firm lifecycle, executable PoC + fix-patch delivery, a Rust pre-scanner + cross-audit memory, 1,346 checks across 20 checklists, and 131 real-world attack vectors.",
       "contributors": [
         "frcd10",
         "kauenet",
+        "nisargpatel7042lva",
         "panditdhamdhere"
       ],
       "files": [
@@ -1100,7 +1101,7 @@
       },
       "commitSha": "5c203c84fa265777e35db96e39803247375396cd",
       "commitDate": "2026-10-22T16:38:33Z",
-      "pinnedAt": "2026-11-30T18:30:51.190Z",
+      "pinnedAt": "2026-12-03T09:13:35.823Z",
       "tag": "v7.6.0",
       "url": "https://github.com/solanabr/auditor-skill",
       "logo": "/logos/solanabr.png"
@@ -1534,7 +1535,7 @@
       },
       "commitSha": "a738bc8f54fcc39d40647ca791a5af375025c72d",
       "commitDate": "2026-10-23T22:34:08Z",
-      "pinnedAt": "2026-11-30T18:30:51.190Z",
+      "pinnedAt": "2026-12-03T09:13:35.823Z",
       "url": "https://github.com/solanabr/startup-builder-skill",
       "logo": "/logos/solanabr.png"
     }
@@ -4974,7 +4975,7 @@
       "pin": "release-tag",
       "kitStats": true,
       "stars": 113,
-      "pushedAt": "2026-11-23",
+      "pushedAt": "2026-12-03",
       "license": "MIT",
       "description": "Claude Code / Codex / AI configs for the expert Solana builder. CLAUDE.md, agents, commands, hooks, rules, skills and settings across Web, Anchor, Pinnochio, Unity, Mobile, security and more.",
       "skillCount": 1,
@@ -5033,7 +5034,7 @@
       "commitSha": "6dcd31a475a77c952138e387d8fe4b9ed52262b6",
       "logo": "/logos/solanabr.png",
       "commitDate": "2026-10-09T16:31:43Z",
-      "pinnedAt": "2026-11-30T18:30:51.190Z",
+      "pinnedAt": "2026-12-03T09:13:35.823Z",
       "stats": {
         "version": "2.4.0",
         "agents": 15,

@@ -11,7 +11,7 @@ description: |
 ---
 
 <!--
-  Mirror of https://github.com/berkayoztunc/orquestra/blob/a09bd18fc49dd479d944b5753929e9543868b64d/.claude/skills/orquestra-mcp-connect/SKILL.md hosted by kit.superteam.codes.
+  Mirror of https://github.com/berkayoztunc/orquestra/blob/b725d2c7ec741d5c2dca96757adc45c8c60e70f9/.claude/skills/orquestra-mcp-connect/SKILL.md hosted by kit.superteam.codes.
   Relative links were rewritten to GitHub URLs pinned to the mirrored commit —
   companion files are not hosted here; the upstream repo is the source of truth.
 -->

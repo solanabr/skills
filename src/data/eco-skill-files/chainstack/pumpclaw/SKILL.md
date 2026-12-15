@@ -19,7 +19,7 @@ metadata:
 ---
 
 <!--
-  Mirror of https://github.com/chainstacklabs/pumpclaw/blob/b7ba18c9ca2f83949a1ec42003728d01e1eca7aa/SKILL.md hosted by kit.superteam.codes.
+  Mirror of https://github.com/chainstacklabs/pumpclaw/blob/c0c51ceba472ce8f15d1a2bb0c194094587b7fe8/SKILL.md hosted by kit.superteam.codes.
   Relative links were rewritten to GitHub URLs pinned to the mirrored commit —
   companion files are not hosted here; the upstream repo is the source of truth.
 -->
@@ -200,6 +200,6 @@ These apply to ALL commands:
 
 ## Full Command Reference
 
-See [references/OPERATIONS.md](https://github.com/chainstacklabs/pumpclaw/blob/b7ba18c9ca2f83949a1ec42003728d01e1eca7aa/references/OPERATIONS.md) for complete details on all commands.
-See [references/SAFETY.md](https://github.com/chainstacklabs/pumpclaw/blob/b7ba18c9ca2f83949a1ec42003728d01e1eca7aa/references/SAFETY.md) for trading safety guidelines.
-See [assets/token-lifecycle.md](https://github.com/chainstacklabs/pumpclaw/blob/b7ba18c9ca2f83949a1ec42003728d01e1eca7aa/assets/token-lifecycle.md) for the bonding curve → graduation → AMM flow.
+See [references/OPERATIONS.md](https://github.com/chainstacklabs/pumpclaw/blob/c0c51ceba472ce8f15d1a2bb0c194094587b7fe8/references/OPERATIONS.md) for complete details on all commands.
+See [references/SAFETY.md](https://github.com/chainstacklabs/pumpclaw/blob/c0c51ceba472ce8f15d1a2bb0c194094587b7fe8/references/SAFETY.md) for trading safety guidelines.
+See [assets/token-lifecycle.md](https://github.com/chainstacklabs/pumpclaw/blob/c0c51ceba472ce8f15d1a2bb0c194094587b7fe8/assets/token-lifecycle.md) for the bonding curve → graduation → AMM flow.

@@ -4,7 +4,7 @@ description: "Inspect the legacy Drift Protocol integration and its availability
 ---
 
 <!--
-  Mirror of https://github.com/ChainGPT-org/chaingpt-claude-skill/blob/075b93ccbd3d9c4634ba32cfdd3e9be9aa995a6f/skills/drift/SKILL.md hosted by kit.superteam.codes.
+  Mirror of https://github.com/ChainGPT-org/chaingpt-claude-skill/blob/726a0308bfe68a50f113ca97a7c3eac5aba9e896/skills/drift/SKILL.md hosted by kit.superteam.codes.
   Relative links were rewritten to GitHub URLs pinned to the mirrored commit —
   companion files are not hosted here; the upstream repo is the source of truth.
 -->
@@ -46,7 +46,7 @@ availability checks. Surface errors and missing coverage explicitly.
 
 ## Reference
 
-- [Provider investigation and remaining gaps](https://github.com/ChainGPT-org/chaingpt-claude-skill/blob/075b93ccbd3d9c4634ba32cfdd3e9be9aa995a6f/docs/provider-warning-followup.md)
+- [Provider investigation and remaining gaps](https://github.com/ChainGPT-org/chaingpt-claude-skill/blob/726a0308bfe68a50f113ca97a7c3eac5aba9e896/docs/provider-warning-followup.md)
 - [Legacy app pause notice](https://app.drift.trade/)
 - Original Drift program: `dRiftyHA39MWEi3m9aunc5MzRF1JYuBsbn6VPcn33UH`
 - Legacy public endpoints: `https://dlob.drift.trade`, `https://data.api.drift.trade`

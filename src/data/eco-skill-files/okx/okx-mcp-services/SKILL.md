@@ -4,12 +4,12 @@ description: "Use NewsLiquid / 6551 APIs with wallet-backed credentials. Use for
 license: MIT
 metadata:
   author: okx
-  version: "4.6.14"
+  version: "4.6.15"
   homepage: "https://web3.okx.com"
 ---
 
 <!--
-  Mirror of https://github.com/okx/onchainos-skills/blob/e3f956ce2ce69c42624f5c3e104d1d8934e7fb7c/skills/okx-mcp-services/SKILL.md hosted by kit.superteam.codes.
+  Mirror of https://github.com/okx/onchainos-skills/blob/4e45625283ed32358e46989b8c874fc2c169bed4/skills/okx-mcp-services/SKILL.md hosted by kit.superteam.codes.
   Relative links were rewritten to GitHub URLs pinned to the mirrored commit —
   companion files are not hosted here; the upstream repo is the source of truth.
 -->
@@ -33,16 +33,16 @@ Apply execution preflight to CLI operations only after service selection. For lo
 
 Preflight checks: At the start of each thread, complete the checks in `../okx-agentic-wallet/_shared/preflight.md`. If missing, read `_shared/preflight.md`.
 
-Use a matching CLI/Skill build with `onchainos service`. Read [service-cli-reference.md](https://github.com/okx/onchainos-skills/blob/e3f956ce2ce69c42624f5c3e104d1d8934e7fb7c/skills/okx-mcp-services/references/service-cli-reference.md) for the common contract.
+Use a matching CLI/Skill build with `onchainos service`. Read [service-cli-reference.md](https://github.com/okx/onchainos-skills/blob/4e45625283ed32358e46989b8c874fc2c169bed4/skills/okx-mcp-services/references/service-cli-reference.md) for the common contract.
 
 ## Intent Routing
 
 | User intent | Reference |
 | --- | --- |
-| Explicit NewsLiquid/6551 operation or clear continuation | [NewsLiquid router](https://github.com/okx/onchainos-skills/blob/e3f956ce2ce69c42624f5c3e104d1d8934e7fb7c/skills/okx-mcp-services/references/newsliquid/router.md) |
-| Inspect service login and Token retrieval | [Service CLI](https://github.com/okx/onchainos-skills/blob/e3f956ce2ce69c42624f5c3e104d1d8934e7fb7c/skills/okx-mcp-services/references/service-cli-reference.md) |
+| Explicit NewsLiquid/6551 operation or clear continuation | [NewsLiquid router](https://github.com/okx/onchainos-skills/blob/4e45625283ed32358e46989b8c874fc2c169bed4/skills/okx-mcp-services/references/newsliquid/router.md) |
+| Inspect service login and Token retrieval | [Service CLI](https://github.com/okx/onchainos-skills/blob/4e45625283ed32358e46989b8c874fc2c169bed4/skills/okx-mcp-services/references/service-cli-reference.md) |
 
-For the chosen provider, read only the relevant directly linked reference: [account](https://github.com/okx/onchainos-skills/blob/e3f956ce2ce69c42624f5c3e104d1d8934e7fb7c/skills/okx-mcp-services/references/newsliquid/account.md), [queries](https://github.com/okx/onchainos-skills/blob/e3f956ce2ce69c42624f5c3e104d1d8934e7fb7c/skills/okx-mcp-services/references/newsliquid/query.md), [billing](https://github.com/okx/onchainos-skills/blob/e3f956ce2ce69c42624f5c3e104d1d8934e7fb7c/skills/okx-mcp-services/references/newsliquid/billing.md), [monitoring](https://github.com/okx/onchainos-skills/blob/e3f956ce2ce69c42624f5c3e104d1d8934e7fb7c/skills/okx-mcp-services/references/newsliquid/monitoring.md), [presentation](https://github.com/okx/onchainos-skills/blob/e3f956ce2ce69c42624f5c3e104d1d8934e7fb7c/skills/okx-mcp-services/references/newsliquid/presentation.md), [HTTP contract](https://github.com/okx/onchainos-skills/blob/e3f956ce2ce69c42624f5c3e104d1d8934e7fb7c/skills/okx-mcp-services/references/newsliquid/http-api.md), [stream protocol](https://github.com/okx/onchainos-skills/blob/e3f956ce2ce69c42624f5c3e104d1d8934e7fb7c/skills/okx-mcp-services/references/newsliquid/newsliquid-ws-protocol.md), or [troubleshooting](https://github.com/okx/onchainos-skills/blob/e3f956ce2ce69c42624f5c3e104d1d8934e7fb7c/skills/okx-mcp-services/references/newsliquid/newsliquid-troubleshooting.md).
+For the chosen provider, read only the relevant directly linked reference: [account](https://github.com/okx/onchainos-skills/blob/4e45625283ed32358e46989b8c874fc2c169bed4/skills/okx-mcp-services/references/newsliquid/account.md), [queries](https://github.com/okx/onchainos-skills/blob/4e45625283ed32358e46989b8c874fc2c169bed4/skills/okx-mcp-services/references/newsliquid/query.md), [billing](https://github.com/okx/onchainos-skills/blob/4e45625283ed32358e46989b8c874fc2c169bed4/skills/okx-mcp-services/references/newsliquid/billing.md), [monitoring](https://github.com/okx/onchainos-skills/blob/4e45625283ed32358e46989b8c874fc2c169bed4/skills/okx-mcp-services/references/newsliquid/monitoring.md), [presentation](https://github.com/okx/onchainos-skills/blob/4e45625283ed32358e46989b8c874fc2c169bed4/skills/okx-mcp-services/references/newsliquid/presentation.md), [HTTP contract](https://github.com/okx/onchainos-skills/blob/4e45625283ed32358e46989b8c874fc2c169bed4/skills/okx-mcp-services/references/newsliquid/http-api.md), [stream protocol](https://github.com/okx/onchainos-skills/blob/4e45625283ed32358e46989b8c874fc2c169bed4/skills/okx-mcp-services/references/newsliquid/newsliquid-ws-protocol.md), or [troubleshooting](https://github.com/okx/onchainos-skills/blob/4e45625283ed32358e46989b8c874fc2c169bed4/skills/okx-mcp-services/references/newsliquid/newsliquid-troubleshooting.md).
 
 ## CLI Reference Access
 

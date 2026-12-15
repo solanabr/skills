@@ -8,7 +8,7 @@ metadata:
 ---
 
 <!--
-  Mirror of https://github.com/helius-labs/core-ai/blob/205c51f38cfdceea2f37fb5fabfda7c160c0877d/helius-skills/helius/SKILL.md hosted by kit.superteam.codes.
+  Mirror of https://github.com/helius-labs/core-ai/blob/9fcc4f52863058c9a3cf13b01d204374bd031e02/helius-skills/helius/SKILL.md hosted by kit.superteam.codes.
   Relative links were rewritten to GitHub URLs pinned to the mirrored commit —
   companion files are not hosted here; the upstream repo is the source of truth.
 -->
@@ -79,11 +79,11 @@ Identify what the user is building, then read the relevant reference files befor
 
 ### Real-Time Streaming
 **Read**: `references/laserstream.md` OR `references/websockets.md`
-**APIs**: Enhanced WebSockets (`transactionSubscribe`, `accountSubscribe`), Laserstream gRPC, Gatekeeper WebSocket (`parsedTransactionSubscribe`, `preconfSubscribe`, `preprocessedSubscribe`)
+**APIs**: Enhanced WebSockets (`transactionSubscribe`, `accountSubscribe`), Laserstream gRPC, `wss://beta.helius-rpc.com` streams (`parsedTransactionSubscribe`, `preconfSubscribe`, `preprocessedSubscribe`)
 **MCP tools** (if available): `transactionSubscribe`, `accountSubscribe`, `laserstreamSubscribe`, `parsedTransactionSubscribe`, `describeProgram`, `preconfSubscribe`, `getPreConfCoverage`, `preprocessedSubscribe`
 **When**: real-time monitoring, live dashboards, alerting, trading apps, block/slot streaming, indexing, program/account tracking
 Enhanced WebSockets (Developer+) for most needs; Laserstream gRPC (Business+ mainnet) for lowest latency and replay.
-The Gatekeeper WebSocket (`wss://beta.helius-rpc.com`, mainnet only) serves three more streams: Parsed Streams (`parsedTransactionSubscribe`, all plans) for transactions decoded into named instructions, events, and accounts, filtered by program; Preconfirmations (`preconfSubscribe`, paid plans) and Preprocessed Transactions (`preprocessedSubscribe`, paid plans) for seeing transactions before they execute. The MCP tools return a validated subscription and code; they don't open a connection. Confirm instruction and account role names with `describeProgram` before filtering on them.
+`wss://beta.helius-rpc.com` (mainnet only; `mainnet.helius-rpc.com` returns `-32601` for these methods) serves three more streams: Parsed Streams (`parsedTransactionSubscribe`, all plans) for transactions decoded into named instructions, events, and accounts, filtered by program; Preconfirmations (`preconfSubscribe`, paid plans) and Preprocessed Transactions (`preprocessedSubscribe`, paid plans) for seeing transactions before they execute. The MCP tools return a validated subscription and code; they don't open a connection. Confirm instruction and account role names with `describeProgram` before filtering on them.
 
 ### Event Pipelines (Webhooks)
 **Read**: `references/webhooks.md`

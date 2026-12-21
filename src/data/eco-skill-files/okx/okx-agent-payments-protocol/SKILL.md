@@ -4,12 +4,12 @@ description: "Handle agent payments and paid endpoints via x402, MPP, payment li
 license: MIT
 metadata:
   author: okx
-  version: "4.6.15"
+  version: "4.7.0"
   homepage: "https://web3.okx.com"
 ---
 
 <!--
-  Mirror of https://github.com/okx/onchainos-skills/blob/4e45625283ed32358e46989b8c874fc2c169bed4/skills/okx-agent-payments-protocol/SKILL.md hosted by kit.superteam.codes.
+  Mirror of https://github.com/okx/onchainos-skills/blob/5ccb9ddd37d247f5b429b382fc010547fe6c024e/skills/okx-agent-payments-protocol/SKILL.md hosted by kit.superteam.codes.
   Relative links were rewritten to GitHub URLs pinned to the mirrored commit —
   companion files are not hosted here; the upstream repo is the source of truth.
 -->

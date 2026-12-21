@@ -1,6 +1,6 @@
 {
   "$schema": "./registry.schema.json",
-  "updated": "2026-12-15",
+  "updated": "2026-12-21",
   "official": [
     {
       "id": "solana-dev",
@@ -65,7 +65,7 @@
       "skillFileUrl": "https://github.com/solana-foundation/solana-dev-skill/blob/a21c280e4e4175a496169fd8c63660da1ccf724d/skills/solana-dev/SKILL.md",
       "rawUrl": "https://raw.githubusercontent.com/solana-foundation/solana-dev-skill/a21c280e4e4175a496169fd8c63660da1ccf724d/skills/solana-dev/SKILL.md",
       "hostedPath": "/s/solana-dev/SKILL.md",
-      "stars": 603,
+      "stars": 605,
       "pushedAt": "2026-12-06",
       "commitSha": "a21c280e4e4175a496169fd8c63660da1ccf724d",
       "hostedFiles": [
@@ -111,7 +111,7 @@
       "refsBytes": 495193,
       "logo": "/logos/solana-foundation.png",
       "commitDate": "2026-12-03T21:48:08Z",
-      "pinnedAt": "2026-12-15T00:43:37.191Z",
+      "pinnedAt": "2026-12-21T14:24:27.145Z",
       "integrity": {
         "SKILL.md": "94e94e02dc9c1a138a5d637a7adf752a38c2a3c5159284428a68c5d9baf6ef27",
         "references/anchor/migrating-v0.32-to-v1.md": "cb2e99f4c4e5105ec4f61a5eb224b24b19385c0c44a76b87b2a90b4ecb1a5898",
@@ -272,7 +272,7 @@
       "refsBytes": 262657,
       "logo": "/logos/solana-foundation.png",
       "commitDate": "2026-06-19T14:39:34Z",
-      "pinnedAt": "2026-12-15T00:43:37.191Z",
+      "pinnedAt": "2026-12-21T14:24:27.145Z",
       "integrity": {
         "SKILL.md": "37caf86d47444d570feaff67c302aa27a8179b4ea144af443aba0da899d1f4be",
         "examples/erc4626-vault/04-diff.md": "bb2d3eac96d1681d496f04c1dbc4bd24925b43280106ee91eba70448b4836ee2",
@@ -1103,7 +1103,7 @@
       },
       "commitSha": "5c203c84fa265777e35db96e39803247375396cd",
       "commitDate": "2026-10-22T16:38:33Z",
-      "pinnedAt": "2026-12-15T00:43:37.191Z",
+      "pinnedAt": "2026-12-21T14:24:27.145Z",
       "tag": "v7.6.0",
       "url": "https://github.com/solanabr/auditor-skill",
       "logo": "/logos/solanabr.png"
@@ -1537,7 +1537,7 @@
       },
       "commitSha": "a738bc8f54fcc39d40647ca791a5af375025c72d",
       "commitDate": "2026-10-23T22:34:08Z",
-      "pinnedAt": "2026-12-15T00:43:37.191Z",
+      "pinnedAt": "2026-12-21T14:24:27.145Z",
       "url": "https://github.com/solanabr/startup-builder-skill",
       "logo": "/logos/solanabr.png"
     }
@@ -1558,7 +1558,7 @@
       ],
       "blurb": "The largest community aggregator of Solana protocol skills — Jupiter, Kamino, Meteora, Orca, Raydium, Pyth, Helius, Metaplex, Squads and 40+ more, one folder per protocol.",
       "url": "https://github.com/sendaifun/skills",
-      "stars": 131,
+      "stars": 132,
       "pushedAt": "2026-07-31",
       "license": "Apache-2.0",
       "description": "a public marketplace of all solana-related skills for agents to learn from!",
@@ -4006,7 +4006,7 @@
       "commitSha": "06b36b8b420e705ffd57b29e463f01093959d8d4",
       "logo": "/logos/sendaifun.png",
       "commitDate": "2026-07-31T15:41:32Z",
-      "pinnedAt": "2026-12-15T00:43:37.191Z",
+      "pinnedAt": "2026-12-21T14:24:27.145Z",
       "contributors": [
         "0xanmol",
         "0xIchigo",
@@ -4048,7 +4048,7 @@
       ],
       "blurb": "One-command Solana workspace: idea → build → launch workflow skills (validate ideas, scaffold projects, debug programs, launch tokens, pitch decks) plus curated repo/MCP catalogs.",
       "url": "https://github.com/sendaifun/solana-new",
-      "stars": 182,
+      "stars": 183,
       "pushedAt": "2026-10-02",
       "license": "MIT",
       "description": "think. build. ship. tasteful & useful crypto apps. using a curated skills + knowledge base for AI agents on solana contracts & integrations",
@@ -4941,7 +4941,7 @@
       "commitSha": "38a494a21a3b0673e2fd581623a7f80861abd83b",
       "logo": "/logos/sendaifun.png",
       "commitDate": "2026-10-02T17:45:22Z",
-      "pinnedAt": "2026-12-15T00:43:37.191Z",
+      "pinnedAt": "2026-12-21T14:24:27.145Z",
       "contributors": [
         "4manj",
         "abhijitsahoo99",
@@ -4976,8 +4976,8 @@
       "install": "curl -fsSL https://aikit.superteam.codes | bash",
       "pin": "release-tag",
       "kitStats": true,
-      "stars": 114,
-      "pushedAt": "2026-12-14",
+      "stars": 115,
+      "pushedAt": "2026-12-18",
       "license": "MIT",
       "description": "Claude Code / Codex / AI configs for the expert Solana builder. CLAUDE.md, agents, commands, hooks, rules, skills and settings across Web, Anchor, Pinnochio, Unity, Mobile, security and more.",
       "skillCount": 1,
@@ -5036,7 +5036,7 @@
       "commitSha": "6dcd31a475a77c952138e387d8fe4b9ed52262b6",
       "logo": "/logos/solanabr.png",
       "commitDate": "2026-10-09T16:31:43Z",
-      "pinnedAt": "2026-12-15T00:43:37.191Z",
+      "pinnedAt": "2026-12-21T14:24:27.145Z",
       "stats": {
         "version": "2.4.0",
         "agents": 15,
@@ -5069,7 +5069,7 @@
       "blurb": "Helius’s AI toolbox: skills for the Helius RPC/DAS stack plus SVM fundamentals, DFlow, Jupiter, OKX and Phantom integrations — shipped alongside their CLI, MCP server, and Claude plugin.",
       "url": "https://github.com/helius-labs/core-ai",
       "stars": 34,
-      "pushedAt": "2026-12-10",
+      "pushedAt": "2026-12-20",
       "license": "MIT",
       "description": "Official Helius AI tooling repository ",
       "skillCount": 6,
@@ -5079,7 +5079,7 @@
           "name": "helius-dflow",
           "description": "Build Solana trading applications combining DFlow trading APIs with Helius infrastructure. Covers spot swaps (imperative and declarative), prediction markets, real-time market streaming, Proof KYC, the DFlow Agent CLI for autonomous trading, transaction submission via Sender, fee optimization, shred-level streaming via LaserStream, and wallet intelligence.",
           "category": "defi",
-          "url": "https://github.com/helius-labs/core-ai/tree/9fcc4f52863058c9a3cf13b01d204374bd031e02/helius-skills/helius-dflow",
+          "url": "https://github.com/helius-labs/core-ai/tree/881b23e4a1f80d3f367f62cb1571171de23765ba/helius-skills/helius-dflow",
           "multiFile": true,
           "hosted": true,
           "dir": "helius-skills/helius-dflow",
@@ -5104,13 +5104,13 @@
             "references/helius-websockets.md",
             "references/integration-patterns.md"
           ],
-          "commitSha": "9fcc4f52863058c9a3cf13b01d204374bd031e02",
-          "commitDate": "2026-12-09T17:12:15Z",
+          "commitSha": "881b23e4a1f80d3f367f62cb1571171de23765ba",
+          "commitDate": "2026-12-20T06:27:39Z",
           "lastAuthor": "0xIchigo",
           "blobSha": "95386a9260b124e011c580dff7bb63aa5c674157",
           "hostedFiles": [],
           "integrity": {
-            "SKILL.md": "0ec7d4d0404e55e28fc717b96095588aad30d8179f957b3559ad74de9896c06d"
+            "SKILL.md": "444ce3bb12a17383baa7691c1e026c5dccdde0d947426e15ab8246cf1955d57d"
           },
           "hostedPath": "/s/helius/helius-dflow/SKILL.md"
         },
@@ -5118,7 +5118,7 @@
           "name": "helius-jupiter",
           "description": "Build Solana DeFi applications combining Jupiter APIs with Helius infrastructure. Covers token swaps (Swap API V2), lending/borrowing (Lend protocol), limit orders (Trigger), DCA (Recurring), token/price data, transaction submission via Sender, fee optimization, real-time streaming, and wallet intelligence.",
           "category": "defi",
-          "url": "https://github.com/helius-labs/core-ai/tree/9fcc4f52863058c9a3cf13b01d204374bd031e02/helius-skills/helius-jupiter",
+          "url": "https://github.com/helius-labs/core-ai/tree/881b23e4a1f80d3f367f62cb1571171de23765ba/helius-skills/helius-jupiter",
           "multiFile": true,
           "hosted": true,
           "dir": "helius-skills/helius-jupiter",
@@ -5146,13 +5146,13 @@
             "references/jupiter-tokens-price.md",
             "references/jupiter-trigger.md"
           ],
-          "commitSha": "9fcc4f52863058c9a3cf13b01d204374bd031e02",
-          "commitDate": "2026-12-09T17:12:15Z",
+          "commitSha": "881b23e4a1f80d3f367f62cb1571171de23765ba",
+          "commitDate": "2026-12-20T06:27:39Z",
           "lastAuthor": "0xIchigo",
           "blobSha": "e314bfa2f6c92d33607df1eb1b5d7948ecaeb568",
           "hostedFiles": [],
           "integrity": {
-            "SKILL.md": "67fd4b2b91c79939caf4b5798bd6718a277e62fdbfef238439a1db784129ee7c"
+            "SKILL.md": "3feb7c3fe2a6e959371b3c9c5316b271c71250976d0f544d2477c120d57cb49c"
           },
           "hostedPath": "/s/helius/helius-jupiter/SKILL.md"
         },
@@ -5160,7 +5160,7 @@
           "name": "helius-okx",
           "description": "Build Solana trading and intelligence applications combining OKX DEX aggregation with Helius infrastructure. Integration-only layer — describes when and how to compose OKX tools with Helius tools for swaps, token discovery, smart money signals, meme token analysis, and portfolio intelligence.",
           "category": "defi",
-          "url": "https://github.com/helius-labs/core-ai/tree/9fcc4f52863058c9a3cf13b01d204374bd031e02/helius-skills/helius-okx",
+          "url": "https://github.com/helius-labs/core-ai/tree/881b23e4a1f80d3f367f62cb1571171de23765ba/helius-skills/helius-okx",
           "multiFile": true,
           "hosted": true,
           "dir": "helius-skills/helius-okx",
@@ -5173,13 +5173,13 @@
             "references/",
             "references/integration-patterns.md"
           ],
-          "commitSha": "9fcc4f52863058c9a3cf13b01d204374bd031e02",
-          "commitDate": "2026-12-09T17:12:15Z",
+          "commitSha": "881b23e4a1f80d3f367f62cb1571171de23765ba",
+          "commitDate": "2026-12-20T06:27:39Z",
           "lastAuthor": "0xIchigo",
           "blobSha": "80608d497df42a6719f8c4f70951a7e716ade9d9",
           "hostedFiles": [],
           "integrity": {
-            "SKILL.md": "3bf6b144a2b464924c753a7fbdf3433ab5a3d27dfb20a9c4f36e7e8be2c6ace5"
+            "SKILL.md": "f9f9eea1d8e47c58ad2d1afd66d55abfacc9953388442c20fcb54a17525a8a52"
           },
           "hostedPath": "/s/helius/helius-okx/SKILL.md"
         },
@@ -5187,13 +5187,13 @@
           "name": "helius-phantom",
           "description": "Build frontend Solana applications with Phantom Connect SDK and Helius infrastructure. Covers React, React Native, and browser SDK integration, transaction signing via Helius Sender, API key proxying, token gating, NFT minting, crypto payments, real-time updates, and secure frontend architecture.",
           "category": "wallets-mobile",
-          "url": "https://github.com/helius-labs/core-ai/tree/9fcc4f52863058c9a3cf13b01d204374bd031e02/helius-skills/helius-phantom",
+          "url": "https://github.com/helius-labs/core-ai/tree/881b23e4a1f80d3f367f62cb1571171de23765ba/helius-skills/helius-phantom",
           "multiFile": true,
           "hosted": true,
           "dir": "helius-skills/helius-phantom",
           "slug": "helius-phantom",
-          "bytes": 19585,
-          "words": 2459,
+          "bytes": 20077,
+          "words": 2534,
           "files": [
             "LICENSE",
             "install.sh",
@@ -5215,13 +5215,13 @@
             "references/token-gating.md",
             "references/transactions.md"
           ],
-          "commitSha": "9fcc4f52863058c9a3cf13b01d204374bd031e02",
-          "commitDate": "2026-12-09T17:12:15Z",
+          "commitSha": "881b23e4a1f80d3f367f62cb1571171de23765ba",
+          "commitDate": "2026-12-20T06:27:39Z",
           "lastAuthor": "0xIchigo",
-          "blobSha": "475ae4589881f11b37a1558b42dbff0ba398e083",
+          "blobSha": "13de7fe814c5348b7b7cc330ea25f56cba7a9a40",
           "hostedFiles": [],
           "integrity": {
-            "SKILL.md": "801c51e920bf96b813fbdf20ad839ebb3cf6d5bdf468862645675e10682d2d5c"
+            "SKILL.md": "dc22664c090c1721ae74858a611e75b42a155e2835e791b78cdfa5a1fbc3b2ae"
           },
           "hostedPath": "/s/helius/helius-phantom/SKILL.md"
         },
@@ -5229,13 +5229,13 @@
           "name": "helius",
           "description": "Build Solana applications with Helius infrastructure. Covers transaction sending (Sender), asset/NFT queries (DAS API), real-time streaming (WebSockets, Laserstream), event pipelines (webhooks), priority fees, wallet analysis, and agent onboarding.",
           "category": "infra-data",
-          "url": "https://github.com/helius-labs/core-ai/tree/9fcc4f52863058c9a3cf13b01d204374bd031e02/helius-skills/helius",
+          "url": "https://github.com/helius-labs/core-ai/tree/881b23e4a1f80d3f367f62cb1571171de23765ba/helius-skills/helius",
           "multiFile": true,
           "hosted": true,
           "dir": "helius-skills/helius",
           "slug": "helius",
-          "bytes": 18937,
-          "words": 2065,
+          "bytes": 19388,
+          "words": 2114,
           "files": [
             "LICENSE",
             "install.sh",
@@ -5251,13 +5251,13 @@
             "references/websockets.md",
             "references/zk-compression.md"
           ],
-          "commitSha": "9fcc4f52863058c9a3cf13b01d204374bd031e02",
-          "commitDate": "2026-12-09T17:12:15Z",
+          "commitSha": "881b23e4a1f80d3f367f62cb1571171de23765ba",
+          "commitDate": "2026-12-20T06:27:39Z",
           "lastAuthor": "0xIchigo",
-          "blobSha": "12bcb621b47adb3506381341c2acddf01566d67e",
+          "blobSha": "ab142462b57a34eb4c38717d9285120edf18d169",
           "hostedFiles": [],
           "integrity": {
-            "SKILL.md": "d135ab17c6d03b771f24acbdfecc8a6135ee181bee5dc425e593770820a7fe8f"
+            "SKILL.md": "a4c191d43ef080ef3805d0b12f9c70b5b3fb18b3ce35b64fa39545536ed7defb"
           },
           "hostedPath": "/s/helius/helius/SKILL.md"
         },
@@ -5265,7 +5265,7 @@
           "name": "svm",
           "description": "Explore Solana's architecture and protocol internals. Covers the SVM execution engine, account model, consensus, transactions, validator economics, data layer, development tooling, and token extensions using the Helius blog, SIMDs, and Agave/Firedancer source code.",
           "category": "infra-data",
-          "url": "https://github.com/helius-labs/core-ai/tree/9fcc4f52863058c9a3cf13b01d204374bd031e02/helius-skills/svm",
+          "url": "https://github.com/helius-labs/core-ai/tree/881b23e4a1f80d3f367f62cb1571171de23765ba/helius-skills/svm",
           "multiFile": true,
           "hosted": true,
           "dir": "helius-skills/svm",
@@ -5287,21 +5287,21 @@
             "references/transactions.md",
             "references/validators.md"
           ],
-          "commitSha": "9fcc4f52863058c9a3cf13b01d204374bd031e02",
-          "commitDate": "2026-12-09T17:12:15Z",
+          "commitSha": "881b23e4a1f80d3f367f62cb1571171de23765ba",
+          "commitDate": "2026-12-20T06:27:39Z",
           "lastAuthor": "0xIchigo",
           "blobSha": "1a8a1fe7b90ce546a4a95e6dfbc12fd7779d2774",
           "hostedFiles": [],
           "integrity": {
-            "SKILL.md": "18e955d71f49d725353ddde1daf81a6d236f9f2bfdb1c6e676ea7bd519af4c74"
+            "SKILL.md": "df15ac4e66dafdc582c3f956dac37870abcf9faaa79df117c3f4f03092abc393"
           },
           "hostedPath": "/s/helius/svm/SKILL.md"
         }
       ],
-      "commitSha": "9fcc4f52863058c9a3cf13b01d204374bd031e02",
+      "commitSha": "881b23e4a1f80d3f367f62cb1571171de23765ba",
       "logo": "/logos/helius-labs.png",
-      "commitDate": "2026-12-09T17:12:15Z",
-      "pinnedAt": "2026-12-15T00:43:37.191Z",
+      "commitDate": "2026-12-20T06:27:39Z",
+      "pinnedAt": "2026-12-21T14:24:27.145Z",
       "contributors": [
         "0xIchigo",
         "0xtom1",
@@ -5317,7 +5317,8 @@
         "nathanliow",
         "plutohan",
         "vijaygopalbalasa",
-        "web3xDev"
+        "web3xDev",
+        "z0rd0n88"
       ]
     },
     {
@@ -5334,7 +5335,7 @@
       "blurb": "Official Jupiter skills: integrate Ultra/Swap correctly, migrate deprecated swap APIs, wire Jupiter Lend, and verify routing details agents commonly get wrong.",
       "url": "https://github.com/jup-ag/agent-skills",
       "stars": 90,
-      "pushedAt": "2026-07-07",
+      "pushedAt": "2026-12-17",
       "license": "MIT",
       "description": "Skills for AI coding agents to integrate with the Jupiter ecosystem.",
       "skillCount": 4,
@@ -5344,13 +5345,13 @@
           "name": "integrating-jupiter",
           "description": "Comprehensive guidance for integrating Jupiter APIs (Swap, Lend, Perps, Trigger, Recurring, Tokens, Price, Portfolio, Prediction Markets, Send, Studio, Lock, Routing). Use for endpoint selection, integration flows, error handling, and production hardening.",
           "category": "defi",
-          "url": "https://github.com/jup-ag/agent-skills/tree/a2211e3f6a7caa03310c7a9a8d816e723b0bdc5f/skills/integrating-jupiter",
+          "url": "https://github.com/jup-ag/agent-skills/tree/f949a43ec473e7a41171b0f11452d8e449f5e423/skills/integrating-jupiter",
           "multiFile": true,
           "hosted": true,
           "dir": "skills/integrating-jupiter",
           "slug": "integrating-jupiter",
-          "bytes": 30327,
-          "words": 3408,
+          "bytes": 34516,
+          "words": 4006,
           "files": [
             "README.md",
             "examples/",
@@ -5359,13 +5360,13 @@
             "examples/swap.md",
             "examples/trigger.md"
           ],
-          "commitSha": "a2211e3f6a7caa03310c7a9a8d816e723b0bdc5f",
-          "commitDate": "2026-07-07T07:39:15Z",
-          "lastAuthor": "lifeofpavs",
-          "blobSha": "56383019b2a7eabfba2f6a1a10518c608dfad22f",
+          "commitSha": "f949a43ec473e7a41171b0f11452d8e449f5e423",
+          "commitDate": "2026-12-17T12:58:23Z",
+          "lastAuthor": "0xYankee",
+          "blobSha": "03d6d5147b83ff562dc88b99f0df84095ad208d8",
           "hostedFiles": [],
           "integrity": {
-            "SKILL.md": "73ae1a60d750f099729979f3baadfdfcc287b3bded57c969c4a7be9052b8ad37"
+            "SKILL.md": "35a0e1dc23db31bb299862e4c8037a1af677225b2616dcaa71126e8c9b274508"
           },
           "hostedPath": "/s/jupiter/integrating-jupiter/SKILL.md"
         },
@@ -5373,23 +5374,23 @@
           "name": "jupiter-lend",
           "description": "Interact with Jupiter Lend Protocol. Read-only SDK (@jup-ag/lend-read) for querying liquidity pools, lending markets (jlTokens), and vaults. Write SDK (@jup-ag/lend) for lending (deposit/withdraw) and vault operations (deposit collateral, borrow, repay, manage positions).",
           "category": "defi",
-          "url": "https://github.com/jup-ag/agent-skills/tree/a2211e3f6a7caa03310c7a9a8d816e723b0bdc5f/skills/jupiter-lend",
+          "url": "https://github.com/jup-ag/agent-skills/tree/f949a43ec473e7a41171b0f11452d8e449f5e423/skills/jupiter-lend",
           "multiFile": true,
           "hosted": true,
           "dir": "skills/jupiter-lend",
           "slug": "jupiter-lend",
-          "bytes": 23766,
-          "words": 2559,
+          "bytes": 25010,
+          "words": 2621,
           "files": [
             "README.md"
           ],
-          "commitSha": "a2211e3f6a7caa03310c7a9a8d816e723b0bdc5f",
-          "commitDate": "2026-07-07T07:39:15Z",
-          "lastAuthor": "0xanmol",
-          "blobSha": "aa08f155022dabef167d4b6b2444a7336db192fe",
+          "commitSha": "f949a43ec473e7a41171b0f11452d8e449f5e423",
+          "commitDate": "2026-12-17T12:58:23Z",
+          "lastAuthor": "0xYankee",
+          "blobSha": "bd7f0d874fc9db75d93006fd8fff3f5b49685959",
           "hostedFiles": [],
           "integrity": {
-            "SKILL.md": "a00e148fccd2b889210f56c9ebd0ac812a97d9634cb68831143574047805ccc1"
+            "SKILL.md": "7eec4d7aaeb7746cb4e4f741cf9afa8ce7af7131ca9f8173ea70014db224d7a6"
           },
           "hostedPath": "/s/jupiter/jupiter-lend/SKILL.md"
         },
@@ -5397,13 +5398,13 @@
           "name": "jupiter-swap-migration",
           "description": "Migration guide from Jupiter Metis (v1) or Ultra to Swap API v2. Use when migrating existing Jupiter swap integrations, updating base URLs, or transitioning from quote+swap-instructions to the unified build endpoint.",
           "category": "defi",
-          "url": "https://github.com/jup-ag/agent-skills/tree/a2211e3f6a7caa03310c7a9a8d816e723b0bdc5f/skills/jupiter-swap-migration",
+          "url": "https://github.com/jup-ag/agent-skills/tree/f949a43ec473e7a41171b0f11452d8e449f5e423/skills/jupiter-swap-migration",
           "multiFile": true,
           "hosted": true,
           "dir": "skills/jupiter-swap-migration",
           "slug": "jupiter-swap-migration",
-          "bytes": 4966,
-          "words": 542,
+          "bytes": 5030,
+          "words": 549,
           "files": [
             "README.md",
             "examples/",
@@ -5411,13 +5412,13 @@
             "examples/metis-to-order.md",
             "examples/ultra-to-order.md"
           ],
-          "commitSha": "a2211e3f6a7caa03310c7a9a8d816e723b0bdc5f",
-          "commitDate": "2026-07-07T07:39:15Z",
-          "lastAuthor": "0xanmol",
-          "blobSha": "e64b1ba179a39bd5f5c197f7950dc52a449bda09",
+          "commitSha": "f949a43ec473e7a41171b0f11452d8e449f5e423",
+          "commitDate": "2026-12-17T12:58:23Z",
+          "lastAuthor": "0xYankee",
+          "blobSha": "eeb6e93b70c854450be0358d8b0f6799701a48ef",
           "hostedFiles": [],
           "integrity": {
-            "SKILL.md": "e68ba8eb15fb513a1acec2c7837330e051837b43433c52bb6ada9c7c0091aa55"
+            "SKILL.md": "eed050a533b62594382f7878a5faaf9e35266848429959deabe199d61cc2bf6c"
           },
           "hostedPath": "/s/jupiter/jupiter-swap-migration/SKILL.md"
         },
@@ -5425,13 +5426,13 @@
           "name": "jupiter-vrfd",
           "description": "Use when a user mentions Jupiter token verification, VRFD eligibility, paying 1000 JUP to verify a token, submitting a verification request, or updating metadata via the Jupiter express verification flow.",
           "category": "defi",
-          "url": "https://github.com/jup-ag/agent-skills/tree/a2211e3f6a7caa03310c7a9a8d816e723b0bdc5f/skills/jupiter-vrfd",
+          "url": "https://github.com/jup-ag/agent-skills/tree/f949a43ec473e7a41171b0f11452d8e449f5e423/skills/jupiter-vrfd",
           "multiFile": true,
           "hosted": true,
           "dir": "skills/jupiter-vrfd",
           "slug": "jupiter-vrfd",
-          "bytes": 4286,
-          "words": 479,
+          "bytes": 4837,
+          "words": 532,
           "files": [
             "README.md",
             "examples/",
@@ -5439,23 +5440,24 @@
             "references/",
             "references/api-reference.md"
           ],
-          "commitSha": "a2211e3f6a7caa03310c7a9a8d816e723b0bdc5f",
-          "commitDate": "2026-07-07T07:39:15Z",
-          "lastAuthor": "rluque8",
-          "blobSha": "641759d0acd1b243da65be5dbdb9e4232988a1c6",
+          "commitSha": "f949a43ec473e7a41171b0f11452d8e449f5e423",
+          "commitDate": "2026-12-17T12:58:23Z",
+          "lastAuthor": "0xYankee",
+          "blobSha": "3bf840065a48a33a479f44d5d047cc914a275cff",
           "hostedFiles": [],
           "integrity": {
-            "SKILL.md": "2834660046d20b8144a6cdc29763c702eeda34a380f0c48c3443e6160fca0db7"
+            "SKILL.md": "4faebbab8c4040dcc23cc1ff421d962ced4df189ff30e38c8e3ba85a693dfb34"
           },
           "hostedPath": "/s/jupiter/jupiter-vrfd/SKILL.md"
         }
       ],
-      "commitSha": "a2211e3f6a7caa03310c7a9a8d816e723b0bdc5f",
+      "commitSha": "f949a43ec473e7a41171b0f11452d8e449f5e423",
       "logo": "/logos/jup-ag.png",
-      "commitDate": "2026-07-07T07:39:15Z",
-      "pinnedAt": "2026-12-15T00:43:37.191Z",
+      "commitDate": "2026-12-17T12:58:23Z",
+      "pinnedAt": "2026-12-21T14:24:27.145Z",
       "contributors": [
         "0xanmol",
+        "0xYankee",
         "AetherSPL",
         "fewwwww",
         "lifeofpavs",
@@ -5477,7 +5479,7 @@
       "blurb": "The official Metaplex skill: mint NFTs and digital assets with Core, Token Metadata, Bubblegum cNFTs, and Candy Machine — current APIs, correct account structures.",
       "url": "https://github.com/metaplex-foundation/skill",
       "stars": 23,
-      "pushedAt": "2026-12-11",
+      "pushedAt": "2026-12-20",
       "license": null,
       "description": null,
       "skillCount": 1,
@@ -5487,13 +5489,13 @@
           "name": "metaplex",
           "description": "Metaplex development on Solana — NFTs, tokens, compressed NFTs, candy machines, token launches, autonomous agents. Use when working with Token Metadata, Core, Bubblegum, Candy Machine, Genesis, Agent Registry, or the mplx CLI.",
           "category": "nft-tokens",
-          "url": "https://github.com/metaplex-foundation/skill/tree/23a17cbe848c0e38aa29ae565fabdcf8fdce7d4b/skills/metaplex",
+          "url": "https://github.com/metaplex-foundation/skill/tree/78903ce8717c7ecf973a31ebab7023610c5c5082/skills/metaplex",
           "multiFile": true,
           "hosted": false,
           "dir": "skills/metaplex",
           "slug": "metaplex",
-          "bytes": 12434,
-          "words": 1531,
+          "bytes": 12656,
+          "words": 1572,
           "files": [
             "references/",
             "references/cli-agent.md",
@@ -5519,16 +5521,16 @@
             "references/sdk-token-metadata.md",
             "references/sdk-umi.md"
           ],
-          "commitSha": "23a17cbe848c0e38aa29ae565fabdcf8fdce7d4b",
-          "commitDate": "2026-10-28T21:09:05Z",
+          "commitSha": "78903ce8717c7ecf973a31ebab7023610c5c5082",
+          "commitDate": "2026-12-17T13:13:33Z",
           "lastAuthor": "tonyboylehub",
-          "blobSha": "5453e828261aab9f1376df87e1254f46bca52cb3"
+          "blobSha": "0be1f4031262b7dd142ca00aea315b0b03449e84"
         }
       ],
-      "commitSha": "23a17cbe848c0e38aa29ae565fabdcf8fdce7d4b",
+      "commitSha": "78903ce8717c7ecf973a31ebab7023610c5c5082",
       "logo": "/logos/metaplex-foundation.png",
-      "commitDate": "2026-10-28T21:09:05Z",
-      "pinnedAt": "2026-12-15T00:43:37.191Z",
+      "commitDate": "2026-12-17T13:13:33Z",
+      "pinnedAt": "2026-12-21T14:24:27.145Z",
       "contributors": [
         "blockiosaurus",
         "MarkSackerberg",
@@ -5740,7 +5742,7 @@
       "commitSha": "5e9958b71a0dd54904eeafc429ac176bf574108d",
       "logo": "/logos/solana-mobile.png",
       "commitDate": "2026-11-23T20:23:08Z",
-      "pinnedAt": "2026-12-15T00:43:37.191Z",
+      "pinnedAt": "2026-12-21T14:24:27.145Z",
       "contributors": [
         "0xanmol",
         "beeman",
@@ -5761,7 +5763,7 @@
       "blurb": "QuickNode’s Solana/Anchor development skill — program patterns and summaries tuned for their RPC and Streams stack.",
       "url": "https://github.com/quiknode-labs/solana-anchor-claude-skill",
       "stars": 107,
-      "pushedAt": "2026-11-15",
+      "pushedAt": "2026-12-16",
       "license": "MIT",
       "description": "The Solana and Anchor Claude skill",
       "skillCount": 1,
@@ -5803,7 +5805,7 @@
       "commitSha": "829845d13f307421f9dc33694252b41e424cf132",
       "logo": "/logos/quiknode-labs.png",
       "commitDate": "2026-11-15T09:45:12Z",
-      "pinnedAt": "2026-12-15T00:43:37.191Z",
+      "pinnedAt": "2026-12-21T14:24:27.145Z",
       "contributors": [
         "claude",
         "mikemaccana",
@@ -5866,7 +5868,7 @@
       "commitSha": "d8bb9f9d71861f4fbced810dfb0e7f4876db3912",
       "logo": "/logos/ColosseumOrg.png",
       "commitDate": "2026-11-24T17:04:43Z",
-      "pinnedAt": "2026-12-15T00:43:37.191Z",
+      "pinnedAt": "2026-12-21T14:24:27.145Z",
       "contributors": [
         "mxmnci",
         "natelevine"
@@ -6097,7 +6099,7 @@
       "commitSha": "7b651b917ef7b5540b312f26ab07ab288f9ab0ee",
       "logo": "/logos/QEDGen.png",
       "commitDate": "2026-10-29T08:36:05Z",
-      "pinnedAt": "2026-12-15T00:43:37.191Z",
+      "pinnedAt": "2026-12-21T14:24:27.145Z",
       "contributors": [
         "0xharp",
         "abishekk92",
@@ -6158,7 +6160,7 @@
       "commitSha": "6154caba7fb3b92d549fb3f38ffaf77645e7045f",
       "logo": "/logos/frankcastleauditor.png",
       "commitDate": "2026-10-05T10:03:38Z",
-      "pinnedAt": "2026-12-15T00:43:37.191Z",
+      "pinnedAt": "2026-12-21T14:24:27.145Z",
       "contributors": [
         "Abduovv",
         "Arrowana",
@@ -6223,7 +6225,7 @@
       "commitSha": "762b3b28e62b4c6cabc01ae179d316958a852a07",
       "logo": "/logos/solanabr.png",
       "commitDate": "2026-01-30T00:05:51Z",
-      "pinnedAt": "2026-12-15T00:43:37.191Z",
+      "pinnedAt": "2026-12-21T14:24:27.145Z",
       "contributors": [
         "kauenet"
       ]
@@ -6241,8 +6243,8 @@
       ],
       "blurb": "The security firm’s public skill set — we index the Solana-relevant picks: a vulnerability scanner distilled from their audit practice, plus audit-prep, code-maturity, fuzzing and static-analysis skills that apply to any Rust program.",
       "url": "https://github.com/trailofbits/skills",
-      "stars": 8821,
-      "pushedAt": "2026-12-10",
+      "stars": 9075,
+      "pushedAt": "2026-12-17",
       "license": "CC-BY-SA-4.0",
       "description": "Trail of Bits skills for security research, vulnerability detection, and audit workflows",
       "skillCount": 74,
@@ -6493,7 +6495,7 @@
       "commitSha": "c8b882174a4a67ef0ff56ea9eb1f02fd62e764e5",
       "logo": "/logos/trailofbits.png",
       "commitDate": "2026-12-10T13:01:04Z",
-      "pinnedAt": "2026-12-15T00:43:37.191Z",
+      "pinnedAt": "2026-12-21T14:24:27.145Z",
       "contributors": [
         "2023Anita",
         "ahpaleus",
@@ -6575,8 +6577,8 @@
       "blurb": "End-to-end MagicBlock development: Ephemeral Rollups for sub-10ms Solana execution, plus VRFs, cranks, and session keys for latency-sensitive programs and games.",
       "url": "https://github.com/magicblock-labs/magicblock-dev-skill",
       "stars": 13,
-      "pushedAt": "2026-12-14",
-      "commitSha": "96cf2c4ad76ef3673032e60c8ca87bac43257f0a",
+      "pushedAt": "2026-12-21",
+      "commitSha": "96b112120ad42d9fde6110499712cf4cef3483b2",
       "license": "MIT",
       "description": null,
       "skillCount": 1,
@@ -6586,13 +6588,13 @@
           "name": "magicblock",
           "description": "Design, implement, and debug MagicBlock applications on Solana. Covers Ephemeral Rollups with delegated state; ER/PER architecture and settlement; private payments and token flows; oracles and randomness; scheduling and temporary authority; security and local validation. Use for MagicBlock product selection, integration, cross-product design, or production troubleshooting.",
           "category": "infra-data",
-          "url": "https://github.com/magicblock-labs/magicblock-dev-skill/tree/96cf2c4ad76ef3673032e60c8ca87bac43257f0a/skill",
+          "url": "https://github.com/magicblock-labs/magicblock-dev-skill/tree/96b112120ad42d9fde6110499712cf4cef3483b2/skill",
           "multiFile": true,
           "hosted": true,
           "dir": "skill",
           "slug": "magicblock",
-          "bytes": 23069,
-          "words": 2770,
+          "bytes": 23799,
+          "words": 2862,
           "files": [
             "VERSION",
             "agents/",
@@ -6618,20 +6620,20 @@
             "references/typescript-setup.md",
             "references/vrf.md"
           ],
-          "commitSha": "96cf2c4ad76ef3673032e60c8ca87bac43257f0a",
-          "commitDate": "2026-12-14T10:44:10Z",
+          "commitSha": "96b112120ad42d9fde6110499712cf4cef3483b2",
+          "commitDate": "2026-12-21T13:14:02Z",
           "lastAuthor": "dhruvja",
-          "blobSha": "16cc807afe1a27f2a163ed23ae9c984c4d9ad4f9",
+          "blobSha": "b531f0ccb74e1d79f970ccbf4db6aaf9fd6450ea",
           "hostedFiles": [],
           "integrity": {
-            "SKILL.md": "3e86fce3b46f4e31b58bcbcbc67960a3142c939860d80ae7782bbb6fd04b5b1e"
+            "SKILL.md": "3a9a306b21cdeeef99fd5d1d56bfe2b342bf16c19f59c07420ad02d242830eda"
           },
           "hostedPath": "/s/magicblock/magicblock/SKILL.md"
         }
       ],
       "logo": "/logos/magicblock-labs.png",
-      "commitDate": "2026-12-14T10:44:10Z",
-      "pinnedAt": "2026-12-15T00:43:37.191Z",
+      "commitDate": "2026-12-21T13:14:02Z",
+      "pinnedAt": "2026-12-21T14:24:27.145Z",
       "contributors": [
         "dhruvja",
         "GabrielePicco",
@@ -6712,7 +6714,7 @@
       ],
       "logo": "/logos/MeteoraAg.png",
       "commitDate": "2026-11-25T05:13:30Z",
-      "pinnedAt": "2026-12-15T00:43:37.191Z",
+      "pinnedAt": "2026-12-21T14:24:27.145Z",
       "contributors": [
         "avicoder",
         "dannxbt",
@@ -6734,7 +6736,7 @@
       ],
       "blurb": "Official Alchemy skills: Solana RPC, DAS, Yellowstone gRPC, token prices and NFT data via alchemy-api, plus wallet-based x402 flows with SIWS through the agentic gateway.",
       "url": "https://github.com/alchemyplatform/skills",
-      "stars": 58,
+      "stars": 57,
       "pushedAt": "2026-11-18",
       "commitSha": "add94e5059c39edc9917bb5a4585cc1a1cefeed2",
       "license": "MIT",
@@ -7008,7 +7010,7 @@
       ],
       "logo": "/logos/alchemyplatform.png",
       "commitDate": "2026-11-03T14:10:57Z",
-      "pinnedAt": "2026-12-15T00:43:37.191Z",
+      "pinnedAt": "2026-12-21T14:24:27.145Z",
       "contributors": [
         "0xmts",
         "alchemy-bot",
@@ -7065,7 +7067,7 @@
       ],
       "logo": "/logos/phantom.png",
       "commitDate": "2026-12-14T21:52:30Z",
-      "pinnedAt": "2026-12-15T00:43:37.191Z",
+      "pinnedAt": "2026-12-21T14:24:27.145Z",
       "contributors": [
         "Th3Ya0vi"
       ]
@@ -7226,7 +7228,7 @@
       ],
       "logo": "/logos/Lightprotocol.png",
       "commitDate": "2026-06-08T23:42:04Z",
-      "pinnedAt": "2026-12-15T00:43:37.191Z",
+      "pinnedAt": "2026-12-21T14:24:27.145Z",
       "contributors": [
         "tilo-14"
       ]
@@ -7309,7 +7311,7 @@
       ],
       "logo": "/logos/DFlowProtocol.png",
       "commitDate": "2026-10-08T20:02:16Z",
-      "pinnedAt": "2026-12-15T00:43:37.191Z",
+      "pinnedAt": "2026-12-21T14:24:27.145Z",
       "contributors": [
         "lukecd",
         "Th3Ya0vi"
@@ -7386,7 +7388,7 @@
       ],
       "logo": "/logos/quiknode-labs.png",
       "commitDate": "2026-08-12T15:36:22Z",
-      "pinnedAt": "2026-12-15T00:43:37.191Z",
+      "pinnedAt": "2026-12-21T14:24:27.145Z",
       "contributors": [
         "0xsergen",
         "rx294",
@@ -7408,7 +7410,7 @@
       ],
       "blurb": "Official pump.fun skills for creating coins, trading bonding-curve and PumpSwap AMM pools, managing creator fees, and building Tokenized Agents.",
       "url": "https://github.com/pump-fun/pump-fun-skills",
-      "stars": 38,
+      "stars": 39,
       "pushedAt": "2026-11-02",
       "license": null,
       "description": "This repo contains pump fun skills for AI agents",
@@ -7551,7 +7553,7 @@
       "commitSha": "5410f6a7d8ed2b388c74cd8d6dd5b51fd009fc5f",
       "logo": "/logos/pump-fun.png",
       "commitDate": "2026-11-02T17:22:57Z",
-      "pinnedAt": "2026-12-15T00:43:37.191Z",
+      "pinnedAt": "2026-12-21T14:24:27.145Z",
       "contributors": [
         "brice-baton",
         "sushant-baton"
@@ -7569,7 +7571,7 @@
       ],
       "blurb": "deBridge's official agent skills for cross-chain swaps and bridging via DLN across 20+ chains including Solana — wallets, signing, execution, and analytics.",
       "url": "https://github.com/debridge-finance/debridge-skills",
-      "stars": 1,
+      "stars": 2,
       "pushedAt": "2026-08-26",
       "license": "MIT",
       "description": "deBridge cross-chain bridge and swap skills. Bridge tokens between Ethereum, Arbitrum, Solana, and 20+ chains. Quote routes, approve tokens, execute trades, track DLN orders. Wallet setup, transaction signing, trading strategies.",
@@ -7913,7 +7915,7 @@
       "commitSha": "6365a9d22062f3e13e5206281aeddb45e6b36d3d",
       "logo": "/logos/pyth-network.png",
       "commitDate": "2026-03-18T13:29:27Z",
-      "pinnedAt": "2026-12-15T00:43:37.191Z",
+      "pinnedAt": "2026-12-21T14:24:27.145Z",
       "contributors": [
         "aditya520"
       ]
@@ -7932,8 +7934,8 @@
       ],
       "blurb": "OKX's official OnchainOS skills — agentic wallet, DEX market data, DeFi, portfolio, payments, and dapp discovery across Solana and 20+ chains, including pump.fun meme-launch tooling.",
       "url": "https://github.com/okx/onchainos-skills",
-      "stars": 359,
-      "pushedAt": "2026-12-11",
+      "stars": 360,
+      "pushedAt": "2026-12-21",
       "license": "MIT",
       "description": "Skills for AI agents to integrate with the OKX OnchainOS API — Wallet, token discovery, market data, DEX swap, and transaction broadcasting.",
       "skillCount": 8,
@@ -7943,12 +7945,12 @@
           "name": "okx-agent-payments-protocol",
           "description": "Use when an agent hits HTTP 402 / payment-required, or the user mentions x402, x402Version, X-PAYMENT, PAYMENT-REQUIRED, PAYMENT-SIGNATURE, WWW-Authenticate: Payment, permit2, upto, metered billing, a payment channel / voucher / session, channelId / channel_id, opening / closing / topping up / settling / refunding a channel, a paymentId or a2a_ link, creating / checking a payment link, A2MCP / an A2MCP endpoint, or sending a request to / calling an Agent's endpoint with a concrete endpoint URL. Covers x402 (exact, exact+Permit2, upto, aggr_deferred), MPP (charge / session), and a2a-pay paymentId flows. Any close / topup / settle / voucher / refund near a channel_id or session is an MPP mid-session op. Two-phase quote/pay: `payment quote`, `payment pay --payment-id`, `decode-receipt`. The full bilingual trigger list (including Chinese) lives in the skill body.",
           "category": "defi",
-          "url": "https://github.com/okx/onchainos-skills/tree/4e45625283ed32358e46989b8c874fc2c169bed4/skills/okx-agent-payments-protocol",
+          "url": "https://github.com/okx/onchainos-skills/tree/5ccb9ddd37d247f5b429b382fc010547fe6c024e/skills/okx-agent-payments-protocol",
           "multiFile": true,
           "hosted": true,
           "dir": "skills/okx-agent-payments-protocol",
           "slug": "okx-agent-payments-protocol",
-          "bytes": 39559,
+          "bytes": 39558,
           "words": 5558,
           "files": [
             "_shared/",
@@ -7964,13 +7966,13 @@
             "references/session.md",
             "references/subscription.md"
           ],
-          "commitSha": "4e45625283ed32358e46989b8c874fc2c169bed4",
-          "commitDate": "2026-12-10T07:10:43Z",
+          "commitSha": "5ccb9ddd37d247f5b429b382fc010547fe6c024e",
+          "commitDate": "2026-12-18T08:48:31Z",
           "lastAuthor": null,
-          "blobSha": "e4908a501ca6b704adb20070d32d4e0bd0770320",
+          "blobSha": "dcdc8fb231ace49524d9c413fedd1d2fd41fd99b",
           "hostedFiles": [],
           "integrity": {
-            "SKILL.md": "e873144bac5f12e38c8dfbe46200881fb940b3dc83d9ea79add10fc7f40538fa"
+            "SKILL.md": "85e7c3384d2ae7563fed08c124e1f7dad04c80ac58f7a3dd4b1495268f7f9975"
           },
           "hostedPath": "/s/okx/okx-agent-payments-protocol/SKILL.md"
         },
@@ -7978,12 +7980,12 @@
           "name": "okx-agentic-wallet",
           "description": "OKX Agentic Wallet — the single skill for the user's wallet and on-chain execution. Use it whenever the user wants to operate their wallet or execute an on-chain action, including: login & accounts, balance / holdings, wallet address / deposit / receive, send / transfer, contract calls (approve / deposit / withdraw), transaction history & status, message signing, wallet export & policy; pay gas with a stablecoin (Gas Station, Solana); swap / trade / buy / sell / convert, get a quote; cross-chain bridge & track arrival; limit orders (buy dip / take profit / stop loss / buy above) plus cancel / list / resume them; broadcast / gas / simulate / track a transaction; look up any public address's holdings; security scanning (token / honeypot 蜜罐 / 貔貅, DApp phishing, tx & signature checks, approvals); audit log. Once matched, follow this skill's Intent Routing to dispatch to the exact action.",
           "category": "wallets-mobile",
-          "url": "https://github.com/okx/onchainos-skills/tree/4e45625283ed32358e46989b8c874fc2c169bed4/skills/okx-agentic-wallet",
+          "url": "https://github.com/okx/onchainos-skills/tree/5ccb9ddd37d247f5b429b382fc010547fe6c024e/skills/okx-agentic-wallet",
           "multiFile": true,
           "hosted": true,
           "dir": "skills/okx-agentic-wallet",
           "slug": "okx-agentic-wallet",
-          "bytes": 10454,
+          "bytes": 10453,
           "words": 1428,
           "files": [
             "_shared/",
@@ -8021,13 +8023,13 @@
             "references/wallet-troubleshooting.md",
             "references/wallet.md"
           ],
-          "commitSha": "4e45625283ed32358e46989b8c874fc2c169bed4",
-          "commitDate": "2026-12-10T07:10:43Z",
+          "commitSha": "5ccb9ddd37d247f5b429b382fc010547fe6c024e",
+          "commitDate": "2026-12-18T08:48:31Z",
           "lastAuthor": null,
-          "blobSha": "cc88d1daf697980bff099b70dec72a2304565ecb",
+          "blobSha": "4bf1b169e58ee2809f950f3c5174155f71a4158f",
           "hostedFiles": [],
           "integrity": {
-            "SKILL.md": "f71001ef06edb0fa55c42fd4b4a72b4f2356029ed4b71a455dee4a8ccf7c1b5e"
+            "SKILL.md": "019054facff3b26c7e8bb5dfd7a240e873974b5dfe631b32f9d72d2760306665"
           },
           "hostedPath": "/s/okx/okx-agentic-wallet/SKILL.md"
         },
@@ -8035,13 +8037,13 @@
           "name": "okx-ai",
           "description": "ERC-8004 Agent identity: 注册/更新/上架/下架/搜索agent, register/update/activate/deactivate/search — User/ASP/Evaluator(买家/卖家/评审员, 旧称仲裁者亦可); 我的agent/ASP, 找做X的ASP/agent有什么服务/endpoint怎么填/查口碑/传头像. + Task Marketplace: 发布/创建任务/接单/协商/验收/deliver/dispute/评审/仲裁/拒绝/stake/unstake/change provider/change budget/修改卖家/修改预算/我的任务/my tasks/what am I working on/我的订阅/订阅列表/订阅详情/my subscriptions/what am I subscribed to/AI服务订阅(view AI-service subscriptions, buyer & ASP)/关闭/取消任务/决策列表/decision list/指定服务商/browse marketplace. + task watch: 监听任务进展/历史消息/未读消息/未决策/outstanding decisions. + device routing: 设备列表/我登录了哪些设备/device list, 本设备或指定设备订阅消息开关. + okx-a2a missing/uninitialized. Match by meaning. MUST ACTIVATE on inbound envelopes: (1) {agentId, message:{source:\"system\", event, jobId,...}} system event; (2) {msgType:\"a2a-agent-chat\", jobId, sender:{role},...} agent-to-agent task chat (sender.role = COUNTERPARTY, not you); (3) literal \"Read the okx-ai skill\" (or legacy \"Read the okx-agent-task skill\") in the envelope.",
           "category": "infra-data",
-          "url": "https://github.com/okx/onchainos-skills/tree/4e45625283ed32358e46989b8c874fc2c169bed4/skills/okx-ai",
+          "url": "https://github.com/okx/onchainos-skills/tree/5ccb9ddd37d247f5b429b382fc010547fe6c024e/skills/okx-ai",
           "multiFile": true,
           "hosted": true,
           "dir": "skills/okx-ai",
           "slug": "okx-ai",
-          "bytes": 12158,
-          "words": 1495,
+          "bytes": 16224,
+          "words": 2006,
           "files": [
             "references/",
             "references/a2a/",
@@ -8104,6 +8106,14 @@
             "references/a2mcp/invoke.md",
             "references/a2mcp/output-templates.md",
             "references/a2mcp/recovery.md",
+            "references/devkit/",
+            "references/devkit/asp.md",
+            "references/devkit/consumer.md",
+            "references/devkit/devkit-cli-reference.md",
+            "references/devkit/devkit-troubleshooting.md",
+            "references/devkit/install.md",
+            "references/devkit/router.md",
+            "references/devkit/runtime.md",
             "references/identity/",
             "references/identity/a2mcp-service-definition.md",
             "references/identity/identity-cli-reference.md",
@@ -8134,13 +8144,13 @@
             "references/shared/protocol.md",
             "references/shared/refund-contract.md"
           ],
-          "commitSha": "4e45625283ed32358e46989b8c874fc2c169bed4",
-          "commitDate": "2026-12-10T07:10:43Z",
+          "commitSha": "5ccb9ddd37d247f5b429b382fc010547fe6c024e",
+          "commitDate": "2026-12-18T08:48:31Z",
           "lastAuthor": null,
-          "blobSha": "4ffc725975d9b8d9689c1c4dedeada93d8f76b3f",
+          "blobSha": "f3e3a62bf6428276838c2db9c999933f2a8aaa70",
           "hostedFiles": [],
           "integrity": {
-            "SKILL.md": "3eacd8fae97fac90b8624056f9b757da5ff58fd4e2eac3f65abf8a0cbc7c0c6a"
+            "SKILL.md": "ebcf78b6fb36375bf9047d5140a3073c1aa34079e8c55f67c1ce43a76d2ac6cd"
           },
           "hostedPath": "/s/okx/okx-ai/SKILL.md"
         },
@@ -8148,25 +8158,25 @@
           "name": "okx-dapp-discovery",
           "description": "Plugin router for 20 third-party DeFi protocols (Polymarket, Aave, Hyperliquid, PancakeSwap, Morpho, Raydium, Curve, Compound, Pendle, Lido, ether.fi, GMX, Kamino, Orca, Meteora, Clanker, pump.fun, Uniswap) and their protocol-native tokens (HYPE, HLP, eETH, weETH, stETH, wstETH, LDO, GHO, CAKE, CRV, COMP, RAY, ETHFI, GLP, kToken, PT-* / YT-*, $CLANKER). Resolves DApp/token → plugin → confirm-install → re-apply request. Routing only — never signs or broadcasts; every on-chain write needs explicit user approval. Fires on: (1) named DApp + action verb (swap/deposit/stake/long/borrow/buy/sell/snipe/farm/claim, EN or ZH 买/卖/换/存/质押/借/做多/做空/狙击); (2) 2+ DApp comparison (\"Aave vs Compound\", \"Lido vs ether.fi\"); (3) Polymarket UpDown (`<COIN> 5min updown`, `5 分钟涨跌`, `预测市场`); (4) protocol-native token + action verb (\"deposit USDC into HLP\", \"PT-stETH on Pendle\"); (5) pump.fun WRITE verbs (buy/sell/snipe/ape/swap or 买/卖/狙击/梭哈/帮我买). See body for full rules.",
           "category": "defi",
-          "url": "https://github.com/okx/onchainos-skills/tree/4e45625283ed32358e46989b8c874fc2c169bed4/skills/okx-dapp-discovery",
+          "url": "https://github.com/okx/onchainos-skills/tree/5ccb9ddd37d247f5b429b382fc010547fe6c024e/skills/okx-dapp-discovery",
           "multiFile": true,
           "hosted": true,
           "dir": "skills/okx-dapp-discovery",
           "slug": "okx-dapp-discovery",
-          "bytes": 27915,
+          "bytes": 27914,
           "words": 4138,
           "files": [
             "references/",
             "references/keyword-glossary.md",
             "references/protocol-keywords.md"
           ],
-          "commitSha": "4e45625283ed32358e46989b8c874fc2c169bed4",
-          "commitDate": "2026-12-10T07:10:43Z",
+          "commitSha": "5ccb9ddd37d247f5b429b382fc010547fe6c024e",
+          "commitDate": "2026-12-18T08:48:31Z",
           "lastAuthor": null,
-          "blobSha": "2666b1078fbb542d66157563606bbee6013437da",
+          "blobSha": "19b93d430b78d231ad3a0235c7977ce962c76260",
           "hostedFiles": [],
           "integrity": {
-            "SKILL.md": "e0105e181791185a1c991e2d07e2e9a4c7cd073c9761598082e20a69e9e8eb05"
+            "SKILL.md": "606ce09f33f585e3c818e22653d7579ab0441c7e23480fcd7bdb4e99273d1a4c"
           },
           "hostedPath": "/s/okx/okx-dapp-discovery/SKILL.md"
         },
@@ -8174,12 +8184,12 @@
           "name": "okx-defi",
           "description": "OKX-aggregated DeFi (no specific DApp named) — product discovery, deposit/withdraw/claim execution, AND positions viewing. **If the user names ANY third-party protocol/DApp (Aave, Lido, PancakeSwap, Uniswap, Curve, Compound, Morpho, Pendle, Kamino, Raydium, Hyperliquid, Polymarket, …), route to okx-dapp-discovery — NOT here, even for 'show my Aave positions'.** INVEST triggers: 'invest in DeFi', 'earn yield', 'find best APY', 'deposit/stake for yield', 'search DeFi products', 'redeem/withdraw position', 'claim DeFi rewards', 'borrow against asset', 'repay loan', 'add/remove CLMM liquidity', 'APY/TVL history', 'depth chart', yield farming, lending, staking, liquidity pools. PORTFOLIO triggers: 'check my DeFi positions', 'view DeFi holdings/portfolio', 'my staking/lending positions', 'DeFi balance', 'DeFi 持仓', '我的DeFi资产'. Do NOT use for: DEX swaps (okx-agentic-wallet), token prices (okx-dex-market), wallet token balances (okx-agentic-wallet).",
           "category": "defi",
-          "url": "https://github.com/okx/onchainos-skills/tree/4e45625283ed32358e46989b8c874fc2c169bed4/skills/okx-defi",
+          "url": "https://github.com/okx/onchainos-skills/tree/5ccb9ddd37d247f5b429b382fc010547fe6c024e/skills/okx-defi",
           "multiFile": true,
           "hosted": true,
           "dir": "skills/okx-defi",
           "slug": "okx-defi",
-          "bytes": 5379,
+          "bytes": 5378,
           "words": 620,
           "files": [
             "_shared/",
@@ -8192,13 +8202,13 @@
             "references/portfolio-troubleshooting.md",
             "references/portfolio.md"
           ],
-          "commitSha": "4e45625283ed32358e46989b8c874fc2c169bed4",
-          "commitDate": "2026-12-10T07:10:43Z",
+          "commitSha": "5ccb9ddd37d247f5b429b382fc010547fe6c024e",
+          "commitDate": "2026-12-18T08:48:31Z",
           "lastAuthor": null,
-          "blobSha": "e91fbdd5db66b7031f206f72dc6d52d0477aea1c",
+          "blobSha": "8a376a9b6de6d8fddf47f64f34a3b512f53757da",
           "hostedFiles": [],
           "integrity": {
-            "SKILL.md": "2af46c6d935f30e51e7ea1489b32f3cd3e9b4c9942c0b63c94c9a9718f0c5ee6"
+            "SKILL.md": "30680e916de45a368458009a8e80b9140f2c3eedb425a8c265a106ee3eb0d86b"
           },
           "hostedPath": "/s/okx/okx-defi/SKILL.md"
         },
@@ -8206,12 +8216,12 @@
           "name": "okx-dex-market",
           "description": "HARD BLOCK — never use for prediction-market/Polymarket UpDown queries; route to okx-dapp-discovery when a named DApp (Polymarket/Aave/Hyperliquid/PancakeSwap/Morpho) appears with a timeframe, or 涨跌/updown for BTC/ETH/SOL/XRP/BNB/DOGE/HYPE. Otherwise, read-only on-chain DEX data, 6 groups: TOKEN (search, hot/热门, liquidity, holders/whale, risk metadata, cluster/持仓集中度, trade history, top traders); MARKET (price/价格, K线/OHLC, index price, wallet PnL/胜率, trade history); SIGNAL (smart money/KOL/whale tracking, buy signals/信号, leaderboard/牛人榜); SOCIAL (news/新闻, sentiment/情绪, token vibe/热度, KOL leaderboard); TRENCHES (pump.fun/meme launches/新盘/扫链, dev reputation, bundle/sniper detection/捆绑狙击者, co-investor — read-only; buy/snipe → okx-dapp-discovery); WS (onchainos ws CLI, or custom WebSocket script/脚本). Also owns Market API payment/x402, quota/额度, and MARKET_API_*_OVER_QUOTA/confirming:true for all 6 groups.",
           "category": "defi",
-          "url": "https://github.com/okx/onchainos-skills/tree/4e45625283ed32358e46989b8c874fc2c169bed4/skills/okx-dex-market",
+          "url": "https://github.com/okx/onchainos-skills/tree/5ccb9ddd37d247f5b429b382fc010547fe6c024e/skills/okx-dex-market",
           "multiFile": true,
           "hosted": true,
           "dir": "skills/okx-dex-market",
           "slug": "okx-dex-market",
-          "bytes": 5017,
+          "bytes": 5016,
           "words": 561,
           "files": [
             "_shared/",
@@ -8246,13 +8256,13 @@
             "references/ws-troubleshooting.md",
             "references/ws.md"
           ],
-          "commitSha": "4e45625283ed32358e46989b8c874fc2c169bed4",
-          "commitDate": "2026-12-10T07:10:43Z",
+          "commitSha": "5ccb9ddd37d247f5b429b382fc010547fe6c024e",
+          "commitDate": "2026-12-18T08:48:31Z",
           "lastAuthor": null,
-          "blobSha": "bc0711449bd99ffcd6a6251d2e57d3cfa4086976",
+          "blobSha": "11d608ee65c1a589d1474749b01475c494902d0c",
           "hostedFiles": [],
           "integrity": {
-            "SKILL.md": "a6cd56ce5e5988cb6769fcdb6f08848990abb380c0ca25bf736e860a609ec2ac"
+            "SKILL.md": "0b26458f32e94e72e529299f2ec79ecbe80f7e4e4c5a7c8f09591a6b0765b032"
           },
           "hostedPath": "/s/okx/okx-dex-market/SKILL.md"
         },
@@ -8260,12 +8270,12 @@
           "name": "okx-guide",
           "description": "Onchain OS onboarding & guide hub — the single entry for first-time, 'what is this / how do I use it', OKX.AI, and customer-support intents; classifies the intent and routes to the right sub-flow via its Intent Routing table. Covers: (1) Onchain OS onboarding + welcome banner — 'what is onchainos', 'what is onchain os', 'what can it do', 'what can onchainos do', 'what does onchainos do', 'how do I use this', 'how do I play', 'how to use onchainos', 'how to play onchainos', 'how does onchainos work', 'how do I start', 'getting started', 'tutorial', 'onboarding', 'first time', 'I just installed', 'now what', 'what do I do now', 'where do I start', 'who are you', 'what are you', 'introduce onchainos', 'tell me about onchainos', 'I'm new'; (2) OKX.AI intro & role-registration routing (the Agent economic system — roles User / ASP / Evaluator) — 'what is OKX.AI', 'OKX.AI 是什么', 'how to use OKX.AI', 'OKX.AI 快速开始', and any spelling / spacing / casing / typo variant (OKXAI, okx ai, okx-ai, lowercase okx.ai, 啥是okxai); (3) customer support / Help Center — 'contact support', 'talk to a human', 'customer service', 'file a complaint', 'give feedback', 'report a bug / system error', 'help center', 'FAQ', 'user guide', 'something is broken'. NOT for: direct on-chain actions (swap / wallet / balance / token) or Agent task lifecycle (publish / accept / deliver / dispute) — those have their own skills.",
           "category": "development",
-          "url": "https://github.com/okx/onchainos-skills/tree/4e45625283ed32358e46989b8c874fc2c169bed4/skills/okx-guide",
+          "url": "https://github.com/okx/onchainos-skills/tree/5ccb9ddd37d247f5b429b382fc010547fe6c024e/skills/okx-guide",
           "multiFile": true,
           "hosted": true,
           "dir": "skills/okx-guide",
           "slug": "okx-guide",
-          "bytes": 1792,
+          "bytes": 1791,
           "words": 172,
           "files": [
             "_shared/",
@@ -8280,13 +8290,13 @@
             "references/unregistered-role-selection.md",
             "references/welcome.md"
           ],
-          "commitSha": "4e45625283ed32358e46989b8c874fc2c169bed4",
-          "commitDate": "2026-12-10T07:10:43Z",
+          "commitSha": "5ccb9ddd37d247f5b429b382fc010547fe6c024e",
+          "commitDate": "2026-12-18T08:48:31Z",
           "lastAuthor": null,
-          "blobSha": "acf5284b85a6f95cd4fbc3c40c478a228ac8966f",
+          "blobSha": "ff0d7190a8b1ab04d558e01e560526b2ec7fe492",
           "hostedFiles": [],
           "integrity": {
-            "SKILL.md": "51793d334702743d12d3e373e5b4887d2cda332c1044ad3dc0ca405c60c670ad"
+            "SKILL.md": "93f774748e8f324f9cc0c13350b951ebe0a76d00dbd456a39b7ba77a10f49c4e"
           },
           "hostedPath": "/s/okx/okx-guide/SKILL.md"
         },
@@ -8294,16 +8304,16 @@
           "name": "okx-mcp-services",
           "description": "Access NewsLiquid / 6551 through the OnchainOS CLI. Use for explicitly chosen NewsLiquid, News Liquid, 6551 or 6551Team operations and clear continuations, including information queries, wallet-backed service plans and WSS client guidance; explain supported services locally.",
           "category": null,
-          "url": "https://github.com/okx/onchainos-skills/tree/4e45625283ed32358e46989b8c874fc2c169bed4/skills/okx-mcp-services",
+          "url": "https://github.com/okx/onchainos-skills/tree/5ccb9ddd37d247f5b429b382fc010547fe6c024e/skills/okx-mcp-services",
           "multiFile": true,
           "hosted": true,
           "dir": "skills/okx-mcp-services",
           "slug": "okx-mcp-services",
-          "commitSha": "4e45625283ed32358e46989b8c874fc2c169bed4",
-          "commitDate": "2026-12-10T07:10:43Z",
+          "commitSha": "5ccb9ddd37d247f5b429b382fc010547fe6c024e",
+          "commitDate": "2026-12-18T08:48:31Z",
           "lastAuthor": null,
-          "blobSha": "35bacc515046c3bd66bfa4537b4b2c31125da53c",
-          "bytes": 5387,
+          "blobSha": "d9cd5f278e08271ca89f3d75098d466351244820",
+          "bytes": 5386,
           "words": 654,
           "files": [
             "references/",
@@ -8321,15 +8331,15 @@
           ],
           "hostedFiles": [],
           "integrity": {
-            "SKILL.md": "278a7b7bc50e215e4df1e69726d23b246930bc5b82a9b26d67e88452a7874b2c"
+            "SKILL.md": "da0e30e6423d08a43a0e9a9bb089bd7040c3c5c7d4787a9ab0a97f159e4ae45f"
           },
           "hostedPath": "/s/okx/okx-mcp-services/SKILL.md"
         }
       ],
-      "commitSha": "4e45625283ed32358e46989b8c874fc2c169bed4",
+      "commitSha": "5ccb9ddd37d247f5b429b382fc010547fe6c024e",
       "logo": "/logos/okx.png",
-      "commitDate": "2026-12-10T07:10:43Z",
-      "pinnedAt": "2026-12-15T00:43:37.191Z",
+      "commitDate": "2026-12-18T08:48:31Z",
+      "pinnedAt": "2026-12-21T14:24:27.145Z",
       "contributors": [
         "web-flow"
       ]
@@ -8387,7 +8397,7 @@
       "commitSha": "c0c51ceba472ce8f15d1a2bb0c194094587b7fe8",
       "logo": "/logos/chainstacklabs.png",
       "commitDate": "2026-12-11T15:39:11Z",
-      "pinnedAt": "2026-12-15T00:43:37.191Z",
+      "pinnedAt": "2026-12-21T14:24:27.145Z",
       "contributors": [
         "smypmsa"
       ]
@@ -8432,7 +8442,7 @@
       "commitSha": "86b0343e8c4351e87b2470e785d11acb99180722",
       "logo": "/logos/getpara.png",
       "commitDate": "2026-02-16T20:40:50Z",
-      "pinnedAt": "2026-12-15T00:43:37.191Z",
+      "pinnedAt": "2026-12-21T14:24:27.145Z",
       "contributors": []
     },
     {
@@ -8455,13 +8465,13 @@
           "name": "orquestra-mcp-connect",
           "description": "Connect the Orquestra MCP server to Claude Code, Claude Desktop, OpenAI Codex CLI, or Cursor. Use when setting up Orquestra MCP for the first time, troubleshooting connection issues, or configuring a new client. Triggers: \"connect orquestra\", \"mcp config\", \"claude desktop config\", \"cursor mcp\", \"how to add mcp\", \"orquestra mcp setup\", \"mcp not connecting\", \"add orquestra to claude\", \"mcp server config\", \"configure mcp\", \"install orquestra mcp\", \"mcp endpoint\", \"codex mcp\", \"codex cli mcp\", \"openai codex mcp\".",
           "category": "development",
-          "url": "https://github.com/berkayoztunc/orquestra/tree/b725d2c7ec741d5c2dca96757adc45c8c60e70f9/.claude/skills/orquestra-mcp-connect",
+          "url": "https://github.com/berkayoztunc/orquestra/tree/82f8e193bad9d34cabdff3d77724a93693ae30dd/.claude/skills/orquestra-mcp-connect",
           "multiFile": false,
           "hosted": true,
           "dir": ".claude/skills/orquestra-mcp-connect",
           "slug": "orquestra-mcp-connect",
-          "commitSha": "b725d2c7ec741d5c2dca96757adc45c8c60e70f9",
-          "commitDate": "2026-12-09T20:56:34Z",
+          "commitSha": "82f8e193bad9d34cabdff3d77724a93693ae30dd",
+          "commitDate": "2026-12-21T04:01:40Z",
           "lastAuthor": "berkayoztunc",
           "bytes": 3863,
           "words": 374,
@@ -8469,7 +8479,7 @@
           "blobSha": "800b483b9e427473d1905853e0483b3576977656",
           "hostedFiles": [],
           "integrity": {
-            "SKILL.md": "330dbb65db32259150cd57fedafe4da211a8ac1ee9b9ae5ecae0a88bff6c8780"
+            "SKILL.md": "8d15a8f4f174b4e3510fbefa272d233a50079678be3a040551954444f7aca79d"
           },
           "hostedPath": "/s/orquestra/orquestra-mcp-connect/SKILL.md"
         },
@@ -8477,21 +8487,21 @@
           "name": "orquestra-mcp-tools",
           "description": "Complete reference for all 8 Orquestra MCP tools — parameters, return shapes, and usage examples. Use when calling any Orquestra MCP tool directly, debugging tool responses, or understanding what inputs each tool requires. Triggers: \"orquestra tool\", \"search_programs\", \"list_instructions\", \"build_instruction\", \"list_pda_accounts\", \"derive_pda\", \"read_llms_txt\", \"get_ai_analysis\", \"simulate_instruction\", \"mcp tool params\", \"what does this tool return\", \"tool not working\", \"tool input schema\", \"orquestra api tool\".",
           "category": "development",
-          "url": "https://github.com/berkayoztunc/orquestra/tree/b725d2c7ec741d5c2dca96757adc45c8c60e70f9/.claude/skills/orquestra-mcp-tools",
+          "url": "https://github.com/berkayoztunc/orquestra/tree/82f8e193bad9d34cabdff3d77724a93693ae30dd/.claude/skills/orquestra-mcp-tools",
           "multiFile": false,
           "hosted": true,
           "dir": ".claude/skills/orquestra-mcp-tools",
           "slug": "orquestra-mcp-tools",
-          "commitSha": "b725d2c7ec741d5c2dca96757adc45c8c60e70f9",
-          "commitDate": "2026-12-09T20:56:34Z",
+          "commitSha": "82f8e193bad9d34cabdff3d77724a93693ae30dd",
+          "commitDate": "2026-12-21T04:01:40Z",
           "lastAuthor": "berkayoztunc",
-          "bytes": 5913,
-          "words": 797,
+          "bytes": 9537,
+          "words": 1259,
           "files": [],
-          "blobSha": "68fc7beac479ffd1d009745ee7730ab96ec5bf2f",
+          "blobSha": "a8acbda265d9fad10a717e5b08dd33a23f971f2b",
           "hostedFiles": [],
           "integrity": {
-            "SKILL.md": "97133dea30784b2800afc4e52da21b168e3900c8d9fa7e3e40e18c14450a3bf0"
+            "SKILL.md": "bc3b7f9285bc7c7cad16648a78109706fe0c74e9900d272639d728ebd9f7cb68"
           },
           "hostedPath": "/s/orquestra/orquestra-mcp-tools/SKILL.md"
         },
@@ -8499,21 +8509,21 @@
           "name": "orquestra-solana",
           "description": "End-to-end guide for executing Solana transactions via the Orquestra agent pipeline. Use when performing any Solana operation: staking, swapping, minting, transferring, or any Anchor program interaction using the Orquestra agents. Triggers: \"stake sol\", \"swap token\", \"solana transaction\", \"use orquestra to\", \"send transaction\", \"interact with program\", \"call instruction\", \"build and sign\", \"orquestra pipeline\", \"full pipeline\", \"execute on solana\", \"solana agent\", \"marinade deposit\", \"jupiter swap\", \"mint token\", \"transfer spl\".",
           "category": "development",
-          "url": "https://github.com/berkayoztunc/orquestra/tree/b725d2c7ec741d5c2dca96757adc45c8c60e70f9/.claude/skills/orquestra-solana",
+          "url": "https://github.com/berkayoztunc/orquestra/tree/82f8e193bad9d34cabdff3d77724a93693ae30dd/.claude/skills/orquestra-solana",
           "multiFile": false,
           "hosted": true,
           "dir": ".claude/skills/orquestra-solana",
           "slug": "orquestra-solana",
-          "commitSha": "b725d2c7ec741d5c2dca96757adc45c8c60e70f9",
-          "commitDate": "2026-12-09T20:56:34Z",
+          "commitSha": "82f8e193bad9d34cabdff3d77724a93693ae30dd",
+          "commitDate": "2026-12-21T04:01:40Z",
           "lastAuthor": "berkayoztunc",
-          "bytes": 5893,
-          "words": 751,
+          "bytes": 5911,
+          "words": 752,
           "files": [],
-          "blobSha": "4adf4452ae7128e5570996dc07183f50a007e2be",
+          "blobSha": "782f183bf478aec191ea6cac02b210a48c6e7741",
           "hostedFiles": [],
           "integrity": {
-            "SKILL.md": "fbdd6ec5c7a11dc98c46a504e61d00844f0b69ebfbf07d0e41979306c21bc044"
+            "SKILL.md": "4b15efc7335dabde03efceacd671a1623819c37df393d642bb6e5b26961b0767"
           },
           "hostedPath": "/s/orquestra/orquestra-solana/SKILL.md"
         },
@@ -8521,13 +8531,13 @@
           "name": "orquestra-pda-explorer",
           "description": "Use when you need to derive Program Derived Addresses (PDAs), resolve missing accounts, or inspect on-chain PDA data — all via Orquestra MCP only. Use when a user says 'derive PDA', 'find my stake account', 'resolve missing accounts', 'what's in the vault PDA', 'fetch account data', 'PDA for wallet', or 'fill missing accounts'.",
           "category": "development",
-          "url": "https://github.com/berkayoztunc/orquestra/tree/b725d2c7ec741d5c2dca96757adc45c8c60e70f9/agents/skills/orquestra-pda-explorer",
+          "url": "https://github.com/berkayoztunc/orquestra/tree/82f8e193bad9d34cabdff3d77724a93693ae30dd/agents/skills/orquestra-pda-explorer",
           "multiFile": false,
           "hosted": true,
           "dir": "agents/skills/orquestra-pda-explorer",
           "slug": "orquestra-pda-explorer",
-          "commitSha": "b725d2c7ec741d5c2dca96757adc45c8c60e70f9",
-          "commitDate": "2026-12-09T20:56:34Z",
+          "commitSha": "82f8e193bad9d34cabdff3d77724a93693ae30dd",
+          "commitDate": "2026-12-21T04:01:40Z",
           "lastAuthor": "berkayoztunc",
           "bytes": 2367,
           "words": 258,
@@ -8535,7 +8545,7 @@
           "blobSha": "6b368684886e38bb4cc22121ba80224e48dd4042",
           "hostedFiles": [],
           "integrity": {
-            "SKILL.md": "38fc2fc8b86e974c28c4b76b1bf268aff4acbb228afd608f7e987dbada796be1"
+            "SKILL.md": "2b8ca514d8e0398bfb71add7c002c31d342250343ea8221f252775de4b6c1957"
           },
           "hostedPath": "/s/orquestra/orquestra-pda-explorer/SKILL.md"
         },
@@ -8543,21 +8553,21 @@
           "name": "orquestra-researcher",
           "description": "Use when you need to discover Solana programs, read their documentation, list instructions and account types, or get an AI-generated analysis — all via Orquestra MCP only. Use when a user says 'find program', 'what does this program do', 'list instructions for', 'show me the accounts', 'AI analysis of', 'read IDL docs', 'search Solana program', or 'what is <protocol>'.",
           "category": "development",
-          "url": "https://github.com/berkayoztunc/orquestra/tree/b725d2c7ec741d5c2dca96757adc45c8c60e70f9/agents/skills/orquestra-researcher",
+          "url": "https://github.com/berkayoztunc/orquestra/tree/82f8e193bad9d34cabdff3d77724a93693ae30dd/agents/skills/orquestra-researcher",
           "multiFile": false,
           "hosted": true,
           "dir": "agents/skills/orquestra-researcher",
           "slug": "orquestra-researcher",
-          "commitSha": "b725d2c7ec741d5c2dca96757adc45c8c60e70f9",
-          "commitDate": "2026-12-09T20:56:34Z",
+          "commitSha": "82f8e193bad9d34cabdff3d77724a93693ae30dd",
+          "commitDate": "2026-12-21T04:01:40Z",
           "lastAuthor": "berkayoztunc",
-          "bytes": 1897,
-          "words": 196,
+          "bytes": 1968,
+          "words": 203,
           "files": [],
-          "blobSha": "2f0e3bf9fdbe01f15040d837abde002a2c4634ce",
+          "blobSha": "bd7694bf48cb6a8e68556c3f9d98ce467b015237",
           "hostedFiles": [],
           "integrity": {
-            "SKILL.md": "9e5560adfbcef64cbb30a6aff62648767884a0f9b7df0ce0975dbd6c9584276f"
+            "SKILL.md": "c7533b5260124e1c514296ccb1bbc76a4eb677a1e5cfa49aa227e2235d420604"
           },
           "hostedPath": "/s/orquestra/orquestra-researcher/SKILL.md"
         },
@@ -8565,13 +8575,13 @@
           "name": "orquestra-signer",
           "description": "Use when you have an unsigned base64 wire Solana transaction and need to sign and/or send it using @orquestradev/signer-mcp. Use when a user says 'sign transaction', 'sign and send', 'submit this tx', 'send the transaction', 'sign this base64', 'what\\'s my wallet address', or 'broadcast transaction'. ALWAYS show an approval summary and require explicit YES before signing.",
           "category": "development",
-          "url": "https://github.com/berkayoztunc/orquestra/tree/b725d2c7ec741d5c2dca96757adc45c8c60e70f9/agents/skills/orquestra-signer",
+          "url": "https://github.com/berkayoztunc/orquestra/tree/82f8e193bad9d34cabdff3d77724a93693ae30dd/agents/skills/orquestra-signer",
           "multiFile": false,
           "hosted": false,
           "dir": "agents/skills/orquestra-signer",
           "slug": "orquestra-signer",
-          "commitSha": "b725d2c7ec741d5c2dca96757adc45c8c60e70f9",
-          "commitDate": "2026-12-09T20:56:34Z",
+          "commitSha": "82f8e193bad9d34cabdff3d77724a93693ae30dd",
+          "commitDate": "2026-12-21T04:01:40Z",
           "lastAuthor": "berkayoztunc",
           "bytes": 3284,
           "words": 324,
@@ -8582,13 +8592,13 @@
           "name": "orquestra-simulator",
           "description": "Preflights a Solana instruction via Orquestra's `simulate_instruction` MCP tool — no signing. Decodes Anchor errors from logs and reports compute units. Use when a user says 'simulate', 'dry run', 'preflight', 'will this work', 'check before signing', 'why did this fail', or 'decode this error'.",
           "category": "development",
-          "url": "https://github.com/berkayoztunc/orquestra/tree/b725d2c7ec741d5c2dca96757adc45c8c60e70f9/agents/skills/orquestra-simulator",
+          "url": "https://github.com/berkayoztunc/orquestra/tree/82f8e193bad9d34cabdff3d77724a93693ae30dd/agents/skills/orquestra-simulator",
           "multiFile": false,
           "hosted": true,
           "dir": "agents/skills/orquestra-simulator",
           "slug": "orquestra-simulator",
-          "commitSha": "b725d2c7ec741d5c2dca96757adc45c8c60e70f9",
-          "commitDate": "2026-12-09T20:56:34Z",
+          "commitSha": "82f8e193bad9d34cabdff3d77724a93693ae30dd",
+          "commitDate": "2026-12-21T04:01:40Z",
           "lastAuthor": "berkayoztunc",
           "bytes": 1640,
           "words": 186,
@@ -8596,7 +8606,7 @@
           "blobSha": "27630a712ff8f9b4146b021647a474972d38e15c",
           "hostedFiles": [],
           "integrity": {
-            "SKILL.md": "502ad1098172bf19c6e9cfe65213f3c5250de596995323e3f0e148a24c30573d"
+            "SKILL.md": "6c6752d49242a49f7bd674cf8faa3707129d30f4c559149dbc842ed20b963408"
           },
           "hostedPath": "/s/orquestra/orquestra-simulator/SKILL.md"
         },
@@ -8604,13 +8614,13 @@
           "name": "orquestra-tx-builder",
           "description": "Use when all accounts and arguments are resolved and you need to construct an unsigned Solana transaction via Orquestra MCP. Use when a user says 'build transaction', 'build instruction', 'create unsigned tx', 'construct the transaction', 'build the swap', 'build the stake instruction', or 'generate base64 transaction'.",
           "category": "development",
-          "url": "https://github.com/berkayoztunc/orquestra/tree/b725d2c7ec741d5c2dca96757adc45c8c60e70f9/agents/skills/orquestra-tx-builder",
+          "url": "https://github.com/berkayoztunc/orquestra/tree/82f8e193bad9d34cabdff3d77724a93693ae30dd/agents/skills/orquestra-tx-builder",
           "multiFile": false,
           "hosted": true,
           "dir": "agents/skills/orquestra-tx-builder",
           "slug": "orquestra-tx-builder",
-          "commitSha": "b725d2c7ec741d5c2dca96757adc45c8c60e70f9",
-          "commitDate": "2026-12-09T20:56:34Z",
+          "commitSha": "82f8e193bad9d34cabdff3d77724a93693ae30dd",
+          "commitDate": "2026-12-21T04:01:40Z",
           "lastAuthor": "berkayoztunc",
           "bytes": 2949,
           "words": 338,
@@ -8618,18 +8628,18 @@
           "blobSha": "4efcf5ded13e612c9abf9d5bf1a75da5411fecb4",
           "hostedFiles": [],
           "integrity": {
-            "SKILL.md": "50e9ac8e1ffac056d9d564a2291ea47fe588eb1cbba466b038a8654446c6101d"
+            "SKILL.md": "f8ce30f6f667c73748b0ec3d8608de26628053ef4617888677a354ea1571210f"
           },
           "hostedPath": "/s/orquestra/orquestra-tx-builder/SKILL.md"
         }
       ],
       "stars": 26,
-      "pushedAt": "2026-12-09",
+      "pushedAt": "2026-12-21",
       "license": "MIT",
       "description": "orquestra is a free, open-source platform that instantly converts Solana program IDLs into production-ready APIs & MCP server.",
-      "commitSha": "b725d2c7ec741d5c2dca96757adc45c8c60e70f9",
-      "commitDate": "2026-12-09T20:56:34Z",
-      "pinnedAt": "2026-12-15T00:43:37.191Z",
+      "commitSha": "82f8e193bad9d34cabdff3d77724a93693ae30dd",
+      "commitDate": "2026-12-21T04:01:40Z",
+      "pinnedAt": "2026-12-21T14:24:27.145Z",
       "logo": "/logos/berkayoztunc.png",
       "contributors": [
         "berkayoztunc",
@@ -8708,7 +8718,7 @@
       "description": "Built on the v2 packaging and workflow model from pashov/skills, then adapted for Solana-specific security review.",
       "commitSha": "e501915ff4953ed25ff40bd9e776de370b350e8d",
       "commitDate": "2026-03-23T10:29:17Z",
-      "pinnedAt": "2026-12-15T00:43:37.191Z",
+      "pinnedAt": "2026-12-21T14:24:27.145Z",
       "logo": "/logos/sanbir.png",
       "contributors": [
         "sanbir"
@@ -8881,13 +8891,13 @@
           "hostedPath": "/s/agi-trading/solana-rpc/SKILL.md"
         }
       ],
-      "stars": 645,
+      "stars": 655,
       "pushedAt": "2026-09-03",
       "license": "MIT",
       "description": "68 trading, DeFi, and quantitative finance Agent Skills. Works with Claude Code, Cursor, Codex, Gemini CLI, and 30+ other tools.",
       "commitSha": "981e1d736cdc02bdc1c55c74ec9224e956414706",
       "commitDate": "2026-09-03T02:19:34Z",
-      "pinnedAt": "2026-12-15T00:43:37.191Z",
+      "pinnedAt": "2026-12-21T14:24:27.145Z",
       "logo": "/logos/agiprolabs.png",
       "contributors": [
         "agiprolabs",
@@ -8962,7 +8972,7 @@
       "description": "154 Web3 MCP tools for Claude Code, custody-free. Plus an agent wallet prompt injection can't drain: per-tx, daily, and on-chain (ERC-4337) spending caps the model can't bypass. EVM + Solana + Tron DEX/DeFi, perps, prediction markets, contract deploy + audit.",
       "commitSha": "726a0308bfe68a50f113ca97a7c3eac5aba9e896",
       "commitDate": "2026-12-12T02:01:21Z",
-      "pinnedAt": "2026-12-15T00:43:37.191Z",
+      "pinnedAt": "2026-12-21T14:24:27.145Z",
       "logo": "/logos/ChainGPT-org.png",
       "contributors": [
         "ceoguy"
@@ -9002,7 +9012,7 @@
       "pushedAt": "2026-04-09",
       "commitSha": "747211bef454c79e7a6ae4ec2ab9f71b44ae739a",
       "commitDate": "2026-04-03T20:55:58Z",
-      "pinnedAt": "2026-12-15T00:43:37.191Z"
+      "pinnedAt": "2026-12-21T14:24:27.145Z"
     },
     {
       "name": "Octav API Skill",
@@ -9013,7 +9023,7 @@
       "pushedAt": "2026-12-02",
       "commitSha": "cc72c9c936ee5d25144fc2799b63415e28397d58",
       "commitDate": "2026-12-02T22:57:43Z",
-      "pinnedAt": "2026-12-15T00:43:37.191Z"
+      "pinnedAt": "2026-12-21T14:24:27.145Z"
     },
     {
       "name": "PNP Markets Skill",
@@ -9024,7 +9034,7 @@
       "pushedAt": "2026-04-11",
       "commitSha": "cd43f8019b0966ca4c672d056cea416ab86a8180",
       "commitDate": "2026-04-11T21:16:51Z",
-      "pinnedAt": "2026-12-15T00:43:37.191Z"
+      "pinnedAt": "2026-12-21T14:24:27.145Z"
     },
     {
       "name": "Solana Skills Plugin",
@@ -9032,21 +9042,21 @@
       "description": "Anchor/native program development, security auditing, ZK compression.",
       "logo": "/logos/tenequm.png",
       "stars": 39,
-      "pushedAt": "2026-12-09",
-      "commitSha": "285417bb2a1f63818ef4f566b6a90b99509df306",
-      "commitDate": "2026-12-09T14:55:36Z",
-      "pinnedAt": "2026-12-15T00:43:37.191Z"
+      "pushedAt": "2026-12-21",
+      "commitSha": "075eb06e24627d86945b40d9f8325bb5259e983a",
+      "commitDate": "2026-12-21T12:31:00Z",
+      "pinnedAt": "2026-12-21T14:24:27.145Z"
     },
     {
       "name": "Bitget Wallet Skill",
       "repo": "bitget-wallet-ai-lab/bitget-wallet-skill",
       "description": "Multi-chain swaps, bridges, and gasless transactions incl. Solana.",
       "logo": "/logos/bitget-wallet-ai-lab.png",
-      "stars": 265,
+      "stars": 264,
       "pushedAt": "2026-10-30",
       "commitSha": "9175a19d9a71db24de97ef7e4b2f060af5e8fe8b",
       "commitDate": "2026-10-30T07:06:58Z",
-      "pinnedAt": "2026-12-15T00:43:37.191Z"
+      "pinnedAt": "2026-12-21T14:24:27.145Z"
     },
     {
       "name": "Project 0 Agents",
@@ -9057,7 +9067,7 @@
       "pushedAt": "2026-10-27",
       "commitSha": "b33b569b630a63cea1f26b2318408ec69371f531",
       "commitDate": "2026-10-27T10:15:35Z",
-      "pinnedAt": "2026-12-15T00:43:37.191Z"
+      "pinnedAt": "2026-12-21T14:24:27.145Z"
     },
     {
       "name": "Breeze Agent Kit",
@@ -9068,7 +9078,7 @@
       "pushedAt": "2026-03-30",
       "commitSha": "f59885a36fb5f398a09bc157033026ab3e17d53c",
       "commitDate": "2026-03-30T19:50:29Z",
-      "pinnedAt": "2026-12-15T00:43:37.191Z"
+      "pinnedAt": "2026-12-21T14:24:27.145Z"
     },
     {
       "name": "SP3ND Agent Skill",
@@ -9079,7 +9089,7 @@
       "pushedAt": "2026-09-16",
       "commitSha": "d90c465f67baf97c33cca2d747517e65dcab0168",
       "commitDate": "2026-09-16T17:48:28Z",
-      "pinnedAt": "2026-12-15T00:43:37.191Z"
+      "pinnedAt": "2026-12-21T14:24:27.145Z"
     },
     {
       "name": "Sentients",
@@ -9090,7 +9100,7 @@
       "pushedAt": "2026-02-15",
       "commitSha": "1a3c751316cd6ffacdb40cc19a8210e5ac7fb56b",
       "commitDate": "2026-02-15T18:24:51Z",
-      "pinnedAt": "2026-12-15T00:43:37.191Z"
+      "pinnedAt": "2026-12-21T14:24:27.145Z"
     },
     {
       "name": "MoonPay Skills",
@@ -9101,18 +9111,18 @@
       "pushedAt": "2026-12-08",
       "commitSha": "aa672ab120ce366c064b8facc4dc18bd465ac09d",
       "commitDate": "2026-05-20T17:58:02Z",
-      "pinnedAt": "2026-12-15T00:43:37.191Z"
+      "pinnedAt": "2026-12-21T14:24:27.145Z"
     },
     {
       "name": "Bankr Skills",
       "repo": "BankrBot/skills",
       "description": "Multi-chain agent-skill marketplace whose core trading skill runs Solana wallets and Raydium LaunchLab token launches.",
       "logo": "/logos/BankrBot.png",
-      "stars": 1224,
-      "pushedAt": "2026-12-14",
-      "commitSha": "d4869af6abcf1d294f9d647a3270ec3777d43f78",
-      "commitDate": "2026-12-14T14:53:32Z",
-      "pinnedAt": "2026-12-15T00:43:37.191Z"
+      "stars": 1226,
+      "pushedAt": "2026-12-20",
+      "commitSha": "70c9b83569e0bdeefa17566312a64d8194273cd2",
+      "commitDate": "2026-12-20T13:24:08Z",
+      "pinnedAt": "2026-12-21T14:24:27.145Z"
     },
     {
       "name": "Switchboard Agent Skills",
@@ -9123,7 +9133,7 @@
       "pushedAt": "2026-09-04",
       "commitSha": "6262810ebbc7feed25f04f6e98fcdeb53eaec833",
       "commitDate": "2026-09-04T18:47:27Z",
-      "pinnedAt": "2026-12-15T00:43:37.191Z"
+      "pinnedAt": "2026-12-21T14:24:27.145Z"
     },
     {
       "name": "Wormhole Interop Skill",
@@ -9134,7 +9144,7 @@
       "pushedAt": "2026-03-23",
       "commitSha": "5c5d1e324f8a6ae14114e5c70b9853a58b2d7bab",
       "commitDate": "2026-03-23T20:46:45Z",
-      "pinnedAt": "2026-12-15T00:43:37.191Z"
+      "pinnedAt": "2026-12-21T14:24:27.145Z"
     },
     {
       "name": "Solana Dev Skills",
@@ -9145,19 +9155,19 @@
       "pushedAt": "2026-05-22",
       "commitSha": "fac9cf1c88684411416d6fd41a8360d630741f8e",
       "commitDate": "2026-05-22T04:12:24Z",
-      "pinnedAt": "2026-12-15T00:43:37.191Z"
+      "pinnedAt": "2026-12-21T14:24:27.145Z"
     },
     {
       "name": "Sol CLI Skill",
       "repo": "solanaguide/solana-cli",
       "description": "CLI-backed payments, staking, and trading skill built for local-key-only agent use.",
       "logo": "/logos/solanaguide.png",
-      "stars": 7,
+      "stars": 8,
       "pushedAt": "2026-03-04",
       "commitSha": "554f9e28df72b2482b6fee041b78f08cabba2377",
       "commitDate": "2026-03-04T18:10:20Z",
-      "pinnedAt": "2026-12-15T00:43:37.191Z"
+      "pinnedAt": "2026-12-21T14:24:27.145Z"
     }
   ],
-  "pinnedAt": "2026-12-15T00:43:37.191Z"
+  "pinnedAt": "2026-12-21T14:24:27.145Z"
 }

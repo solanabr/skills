@@ -5,7 +5,7 @@ argument-hint: "Program ID or name, known seed values (wallet pubkey, token mint
 ---
 
 <!--
-  Mirror of https://github.com/berkayoztunc/orquestra/blob/b725d2c7ec741d5c2dca96757adc45c8c60e70f9/agents/skills/orquestra-pda-explorer/SKILL.md hosted by kit.superteam.codes.
+  Mirror of https://github.com/berkayoztunc/orquestra/blob/82f8e193bad9d34cabdff3d77724a93693ae30dd/agents/skills/orquestra-pda-explorer/SKILL.md hosted by kit.superteam.codes.
   Relative links were rewritten to GitHub URLs pinned to the mirrored commit —
   companion files are not hosted here; the upstream repo is the source of truth.
 -->

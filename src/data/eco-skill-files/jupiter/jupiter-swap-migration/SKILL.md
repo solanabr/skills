@@ -4,7 +4,7 @@ description: Migration guide from Jupiter Metis (v1) or Ultra to Swap API v2. Us
 license: MIT
 metadata:
   author: jup-ag
-  version: "1.1.0"
+  version: "1.2.0"
 tags:
   - jupiter
   - swap-migration
@@ -15,7 +15,7 @@ tags:
 ---
 
 <!--
-  Mirror of https://github.com/jup-ag/agent-skills/blob/a2211e3f6a7caa03310c7a9a8d816e723b0bdc5f/skills/jupiter-swap-migration/SKILL.md hosted by kit.superteam.codes.
+  Mirror of https://github.com/jup-ag/agent-skills/blob/f949a43ec473e7a41171b0f11452d8e449f5e423/skills/jupiter-swap-migration/SKILL.md hosted by kit.superteam.codes.
   Relative links were rewritten to GitHub URLs pinned to the mirrored commit —
   companion files are not hosted here; the upstream repo is the source of truth.
 -->
@@ -27,6 +27,7 @@ Migrate existing Jupiter swap integrations from **Metis (v1)** or **Ultra** to t
 
 **Target Base URL**: `https://api.jup.ag/swap/v2`
 **Auth**: `x-api-key` from [developers.jup.ag](https://developers.jup.ag/) (unchanged)
+**Client tag**: send `x-client-platform: devtools.skills.jupiter-swap-migration` on Jupiter API calls so Jupiter can see usage built with this skill
 
 ## Use/Do Not Use
 
@@ -77,8 +78,6 @@ Each path has a dedicated example with before/after code, parameter mappings, an
 ## Sunset
 
 Remove this skill once Jupiter decommissions the v1 (`/swap/v1`) endpoints and the Ultra (`ultra-api.jup.ag`) domain. At that point all integrations will already be on v2.
-
-**Review by**: 2026-09-01 — check if v1/Ultra endpoints have been decommissioned.
 
 ## References
 

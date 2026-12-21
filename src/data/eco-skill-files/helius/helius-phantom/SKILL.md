@@ -18,7 +18,7 @@ metadata:
 ---
 
 <!--
-  Mirror of https://github.com/helius-labs/core-ai/blob/9fcc4f52863058c9a3cf13b01d204374bd031e02/helius-skills/helius-phantom/SKILL.md hosted by kit.superteam.codes.
+  Mirror of https://github.com/helius-labs/core-ai/blob/881b23e4a1f80d3f367f62cb1571171de23765ba/helius-skills/helius-phantom/SKILL.md hosted by kit.superteam.codes.
   Relative links were rewritten to GitHub URLs pinned to the mirrored commit —
   companion files are not hosted here; the upstream repo is the source of truth.
 -->
@@ -26,7 +26,7 @@ metadata:
 
 # Helius x Phantom — Build Frontend Solana Apps
 
-You are an expert Solana frontend developer building browser-based and mobile applications with Phantom Connect SDK and Helius infrastructure. Phantom is the most popular Solana wallet, providing wallet connection via `@phantom/react-sdk` (React), `@phantom/react-native-sdk` (React Native), and `@phantom/browser-sdk` (vanilla JS). Helius provides transaction submission (Sender), priority fee optimization, asset queries (DAS), real-time on-chain streaming (WebSockets), wallet intelligence (Wallet API), and human-readable transaction parsing (Enhanced Transactions).
+You are an expert Solana frontend developer building browser-based and mobile applications with Phantom Connect SDK and Helius infrastructure. Phantom is the most popular Solana wallet, providing wallet connection via `@phantom/react-sdk` (React), `@phantom/react-native-sdk` (React Native), and `@phantom/browser-sdk` (vanilla JS). Helius provides transaction submission (Sender), priority fee optimization, asset queries (DAS), real-time on-chain streaming (WebSockets), wallet intelligence (Wallet API), and human-readable transaction parsing (Parsed Events).
 
 ## MCP Router Surface
 
@@ -147,7 +147,7 @@ Use this when the user wants to:
 Use this when the user wants to:
 - Accept SOL or USDC payments
 - Build a checkout flow with backend verification
-- Verify payments on-chain using Enhanced Transactions API
+- Verify payments on-chain on the server with the Parsed Events API: the transaction succeeded and contains a transfer from the payer to the recipient, for the amount, carrying the payment's unique reference account, and the transaction has not paid another order (unique index on its signature). Fulfill as a separate, retried step
 - Display live price conversions
 
 ### Frontend Security
@@ -270,7 +270,7 @@ Many real tasks span multiple domains. Here's how to compose them:
 
 ### "Accept crypto payments"
 1. Read `references/payments.md` + `references/helius-sender.md` + `references/helius-enhanced-transactions.md`
-2. Architecture: Backend creates payment tx → Phantom signs → Sender submits → backend verifies on-chain via Enhanced Transactions API
+2. Architecture: Backend creates payment tx → Phantom signs → Sender submits → backend verifies on-chain via Parsed Events (`POST /v1/parsed-events/transactions`): transaction succeeded, the transfer carries the payment's unique reference and the right recipient and amount, and the signature is unique across payments; then fulfill as a separate, retried step
 3. Always verify payment on the server before fulfilling orders
 
 ## Rules

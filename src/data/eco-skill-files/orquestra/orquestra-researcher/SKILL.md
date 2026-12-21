@@ -5,7 +5,7 @@ argument-hint: "Program name, keyword, or program ID. Optionally specify the net
 ---
 
 <!--
-  Mirror of https://github.com/berkayoztunc/orquestra/blob/b725d2c7ec741d5c2dca96757adc45c8c60e70f9/agents/skills/orquestra-researcher/SKILL.md hosted by kit.superteam.codes.
+  Mirror of https://github.com/berkayoztunc/orquestra/blob/82f8e193bad9d34cabdff3d77724a93693ae30dd/agents/skills/orquestra-researcher/SKILL.md hosted by kit.superteam.codes.
   Relative links were rewritten to GitHub URLs pinned to the mirrored commit —
   companion files are not hosted here; the upstream repo is the source of truth.
 -->
@@ -19,7 +19,7 @@ and enumerate instructions and account types.
 ## Constraints
 
 - ONLY use Orquestra MCP tools: `search_programs`, `read_llms_txt`, `list_instructions`,
-  `list_pda_accounts`, `get_ai_analysis`
+  `list_pda_accounts`, `get_ai_analysis`, `inspect_entity` (Solana Explorer: verified build, upgrade authority)
 - DO NOT derive PDAs, build transactions, or sign anything
 - DO NOT invent program IDs, instruction names, or account fields
 - If multiple programs match, present options and ask the user to choose

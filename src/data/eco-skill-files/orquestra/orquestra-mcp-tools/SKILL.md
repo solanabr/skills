@@ -1,17 +1,18 @@
 ---
 name: orquestra-mcp-tools
 description: |
-  Complete reference for all 8 Orquestra MCP tools — parameters, return shapes,
+  Reference for the Orquestra MCP tools (one server, 24 tools) — parameters, return shapes,
   and usage examples. Use when calling any Orquestra MCP tool directly, debugging
   tool responses, or understanding what inputs each tool requires.
   Triggers: "orquestra tool", "search_programs", "list_instructions", "build_instruction",
   "list_pda_accounts", "derive_pda", "read_llms_txt", "get_ai_analysis",
-  "simulate_instruction", "mcp tool params", "what does this tool return",
+  "simulate_instruction", "inspect_entity", "explain_transaction", "ensure_token_accounts", "read_docs", "orquestra docs", "ATA", "token account missing", "list_flows", "estimate_flow",
+  "propose_to_squads", "mcp tool params", "what does this tool return",
   "tool not working", "tool input schema", "orquestra api tool".
 ---
 
 <!--
-  Mirror of https://github.com/berkayoztunc/orquestra/blob/b725d2c7ec741d5c2dca96757adc45c8c60e70f9/.claude/skills/orquestra-mcp-tools/SKILL.md hosted by kit.superteam.codes.
+  Mirror of https://github.com/berkayoztunc/orquestra/blob/82f8e193bad9d34cabdff3d77724a93693ae30dd/.claude/skills/orquestra-mcp-tools/SKILL.md hosted by kit.superteam.codes.
   Relative links were rewritten to GitHub URLs pinned to the mirrored commit —
   companion files are not hosted here; the upstream repo is the source of truth.
 -->
@@ -186,6 +187,80 @@ Fetch Orquestra's AI-generated analysis of a Solana program.
 - Usage statistics (if available)
 
 ---
+
+## 9. `inspect_entity`
+
+Solana Explorer's decoded view of an address or signature (proxied from the official
+Solana Explorer MCP).
+
+```json
+{ "identifier": "<base58 address or tx signature>", "cluster": "mainnet-beta" }
+```
+
+Returns `{ entity: { kind, ... }, errors }`. For a program: `upgradeable`,
+`upgrade_authority`, `verification.status` (verified build + repo), `security_metadata`,
+`idl.source`, `multisig`. Use it to vet a program before building against it.
+
+## Token accounts (ATAs)
+
+A swap/transfer into a token the wallet never held needs its associated token account (ATA).
+Do not improvise:
+
+- `build_instruction` / `simulate_instruction` add an idempotent create-ATA instruction in front
+  automatically (`ensureAtas`, default true) when the signer's ATA is one of the instruction
+  accounts. The response says "Creates token accounts first". Pass `ensureAtas: false` only if the
+  program creates the ATA itself (`init`).
+- `ensure_token_accounts` — check / create up front:
+
+```json
+{ "owner": "<wallet>", "mints": ["<mint>", "..."], "network": "mainnet-beta" }
+```
+
+Returns each ATA (exists / missing, Token vs Token-2022) and one unsigned transaction creating the
+missing ones; sign + send it first, then build the swap.
+
+## 10. `explain_transaction`
+
+Decode, label and simulate an unsigned transaction (legacy / v0 / v1) before signing.
+
+```json
+{ "serializedTransaction": "<base64 or base58>", "encoding": "auto", "network": "mainnet-beta",
+  "includeSimulation": true, "includeDiffs": true, "vetPrograms": false }
+```
+
+Returns Markdown + a JSON summary (`riskLevel`, `signingWarning`, `simulationSuccess`,
+`decodedError`, instructions with `nameTrust`). If the text starts with `> ⚠️`, show that
+warning to the user and get explicit confirmation before signing: it fires on high risk
+(token approve, authority change, close to a third party, owner change...) or when ≥ 5 SOL /
+≥ 100 USDC leaves the signer. `nameTrust: unverified` names come from a manually uploaded
+or stale IDL — labels only. 5 calls/min.
+
+`simulate_instruction`, `simulate_transaction`, `estimate_flow`, `simulate_flow` take
+`includeDiffs: true` (default false) for balance changes; 60 diff requests/min.
+
+## 11. `read_docs`
+
+The orquestra.dev docs, from inside the agent. Use it when unsure how a parameter, limit or error
+works instead of guessing.
+
+```json
+{}                                                   // index: pages + their sections
+{ "query": "ensureAtas" }                            // search
+{ "page": "api/build", "section": "Missing token accounts" }  // one section
+```
+
+Same pages as MCP resources: `orquestra://docs/<slug>`.
+
+## More tools on the same server
+
+| Group | Tools | Notes |
+|-------|-------|-------|
+| Accounts | `fetch_pda_data`, `get_program_data`, `simulate_transaction` | decode PDAs, filtered getProgramAccounts, raw tx preflight |
+| Squads v4 | `get_squads_multisig`, `propose_to_squads` | build with the vault as authority, then propose; large proposals return several txs to send in order |
+| Flow Engine | `list_flows`, `get_flow_metadata`, `estimate_flow` | try `list_flows` first: a published flow turns inputs straight into unsigned tx(s) |
+| Flow authoring | `get_flow_schema`, `validate_flow`, `simulate_flow`, `publish_flow` | `publish_flow` needs an ingest key and goes live |
+
+`https://api.orquestra.dev/flow/mcp` is a legacy alias serving only the flow tools; use `/mcp`.
 
 ## Common Mistakes
 

@@ -25,7 +25,7 @@ Every audit consumes tokens in two categories:
 
 | Component | Tokens (full corpus, upper bound) | Loaded when |
 |-----------|-----------------------------------|-------------|
-| Checklists (20 files, 1,446 items) | ~50K | per detected language / phase — in-scope only |
+| Checklists (20 files, 1,459 items) | ~50K | per detected language / phase — in-scope only |
 | Known vectors (140 procedures) | ~90K | per phase + language/domain trigger — in-scope only |
 | References (framework idioms, methodologies, orchestration, report-format) | ~100K | per grep marker — only the matched file |
 | Templates + discovery files | ~32K | when a template/discovery step is reached |
@@ -45,7 +45,7 @@ Running `audit-scan` (built at `<auditor-skill root>/tools/auditor-tools/target/
 
 ### Optional: threat-model bootstrap (`scripts/threat-model/collect.sh`)
 
-Runs only on an explicit `--bootstrap` or when a trigger fires (prior audit or incident in intake, fork provenance, prior audits or incident files next to the target); autonomous runs collect offline. The collector itself costs $0 in LLM tokens (under 5 s on raydium-cp-swap, 51 commits, and orca whirlpools, 962 commits). At the default caps (60 rows per section; keyword commits above 300 changed lines add no ADDED rows) `history.md` adds **~8K input tokens** or less; the saved diffs (≤20 files of ≤400 lines, ~40K tokens if all were read) are opened only for rows cited as evidence.
+Runs only on an explicit `--bootstrap` or when a trigger fires (prior audit or incident in intake, fork provenance, prior audits or incident files next to the target); non-interactive runs collect offline. The collector itself costs $0 in LLM tokens (under 5 s on raydium-cp-swap, 51 commits, and orca whirlpools, 962 commits). At the default caps (60 rows per section; keyword commits above 300 changed lines add no ADDED rows) `history.md` adds **~8K input tokens** or less; the saved diffs (≤20 files of ≤400 lines, ~40K tokens if all were read) are opened only for rows cited as evidence.
 
 ### Detection & response (`/auditor:hunt`, `/auditor:respond`)
 
@@ -54,7 +54,7 @@ Incident runs are not yet benchmarked; cost scales with ledger rounds × opus, p
 ### Output Tokens (scales with findings)
 | Component | Tokens | Notes |
 |-----------|--------|-------|
-| Per-item verdicts (1,446 items × ~100 tok) | ~120K | 2-4 lines per item |
+| Per-item verdicts (1,459 items × ~100 tok) | ~120K | 2-4 lines per item |
 | Known vectors results (140 × ~800 tok) | ~94K | Evidence per hack |
 | Findings + recommendations | ~30K | Depends on issues found |
 | Executive summary + tables | ~10K | |

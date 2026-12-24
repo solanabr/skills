@@ -5,7 +5,7 @@
 # auditor-skill — Open-Source AI Security Audit Skill
 
 > Production-grade security audit for any codebase, powered by AI agents.
-> 20 checklists · 1,446 verification items · 140 known attack vectors · executable PoCs + fix patches
+> 20 checklists · 1,459 verification items · 140 known attack vectors · executable PoCs + fix patches
 > A full audit-firm lifecycle (automated + interactive) · Benchmarked against CertiK, SOC 2, OWASP Top 10:2025
 > Verify COSTS.md as a referecence - Running this audit can burn a lot of credits.
 
@@ -13,18 +13,18 @@
 
 ## What Is This?
 
-auditor-skill is a **skill file** (a structured prompt + checklists) that turns any LLM agent (Copilot, Cursor, Windsurf, Claude Code, Codex, etc.) into a professional-grade security auditor. It reads your code file by file, checks 1,446 items across 20 security domains, tests against 140 real-world attack vectors, and produces a structured report with severity scores.
+auditor-skill is a **skill file** (a structured prompt + checklists) that turns any LLM agent (Copilot, Cursor, Windsurf, Claude Code, Codex, etc.) into a professional-grade security auditor. It reads your code file by file, checks 1,459 items across 20 security domains, tests against 140 real-world attack vectors, and produces a structured report with severity scores.
 
 **It is not a SaaS product.** It's a folder of markdown files you install for your AI agent — outside any repository you audit — or send to an LLM API.
 
-> **Adaptation required before use.** This skill was originally developed for a specific Solana/Anchor DeFi project and then generalized. `discovery/file-map.md` assumes that project's layout (`programs/{name}/src/`, `apps/backend/src/`, `apps/web/src/`). If yours differs, record where your code lives at intake instead: the in-scope paths under `QUESTIONS.md` Q39 ("Specific files/modules") and the exclusions under Q44, which `/auditor:intake` writes to `audit_<n>/intake.md` §1. An edited `discovery/file-map.md` in a shared or plugin install is lost on the next update. The questionnaire in `QUESTIONS.md` is a blank template — fill it out (or run `/auditor:intake`) for your project before invoking the auditor. Everything else (checklists, known vectors, output rules) is fully portable as-is.
+> **Adaptation required before use.** This skill was originally developed for a specific Solana/Anchor DeFi project and then generalized. `discovery/file-map.md` assumes that project's layout (`programs/{name}/src/`, `apps/backend/src/`, `apps/web/src/`). If yours differs, record where your code lives at intake instead: the in-scope paths under `QUESTIONS.md` Q39 ("Specific files/modules") and the exclusions under Q44, which `/auditor:intake` writes to the Layout table of `audit_<n>/intake.md` §1. The next interactive intake in the same checkout offers that table again and reuses it only on your yes. An edited `discovery/file-map.md` in a shared or plugin install is lost on the next update. The questionnaire in `QUESTIONS.md` is a blank template — fill it out (or run `/auditor:intake`) for your project before invoking the auditor. Everything else (checklists, known vectors, output rules) is fully portable as-is.
 
 ---
 
-## What It Does (v7.6)
+## What It Does (v7.7)
 
 - **Detection & response, post-incident (v7.6).** `/auditor:hunt` works through transaction history, program logs and Geyser/indexer exports with a written hypothesis ledger; `/auditor:respond` starts from a signature, address or alert and establishes whether the attack landed, how far it reached, and why. Verdicts follow a single [ladder](references/detection-response/README.md#the-verdict-ladder-the-one-normative-copy); the response plan is for humans to carry out — the track acts on nothing. Ported Solana-native from Anthropic's defending-code-reference-harness.
-- **History-seeded threat models (v7.6).** `/auditor:threat-model --bootstrap` starts the threat model from what already went wrong: removed or quietly added account guards, reverts and fix commits in the target's history, a fork's distance from its parent, prior audit reports, post-mortems and incident records. One read-only, hardened collector (`scripts/threat-model/collect.sh`) gathers it; autonomous runs stay offline, and every goal cites its evidence.
+- **History-seeded threat models (v7.6).** `/auditor:threat-model --bootstrap` starts the threat model from what already went wrong: removed or quietly added account guards, reverts and fix commits in the target's history, a fork's distance from its parent, prior audit reports, post-mortems and incident records. One read-only, hardened collector (`scripts/threat-model/collect.sh`) gathers it; non-interactive runs stay offline, and every goal cites its evidence.
 - **GitHub Actions trigger trust (v7.6).** A CI playbook (`references/vuln-classes/github-actions.md`) for the shapes an outside account uses to reach a privileged job — comment-triggered commands without per-event author gating, expression and env-file injection, `pull_request_target` / `workflow_run` pwn requests with artifact and cache poisoning, and AI coding agents in CI — with KV-139/140, checklist 13 §13.13 (DEP-090..096), AI-034..035, read-only rules of engagement, and zsh-safe locator recipes backed by a fixture self-test.
 - **Operating safety & dependency-update review (v7.6).** A new OUTPUT-RULES Rule 11 covers five things. Target code runs in the execution mode chosen at intake (isolated recommended; native allowed, with a report caveat). Outside-service use is disclosed. Untrusted `.git/` checkouts are read without letting git run their config. Audit output never reaches git or a public CI log. Bundled scripts and tools run from the installation, never from a path in the audited repository. Checklist 11 §11.11 (SC-059..062) reviews what a dependency bump's *published code* actually changed, wired into `/auditor:diff-audit` and `/auditor:re-audit`. KV-077 and SC-005 now catch the hijacked `@solana/web3.js` 1.95.6 / 1.95.7 releases.
 - **Trail of Bits pin, reviewed and visible (v7.6).** `vendor/trailofbits` moves from `cfe5d7b` (2026-06-30) to `82fe822` (2026-09-28) after a full delta review; upstream had since fixed a semgrep path that silently dropped two third-party rulesets and SARIF parsing that read CodeQL severities as zero errors. The pin is shown under Installation, fetched shallow, checked by CI against the gitlink, and moved by a monthly Dependabot PR that a maintainer reviews with `scripts/tob-delta-review.sh`; plugin users receive it with this release.
@@ -52,6 +52,7 @@ auditor-skill is a **skill file** (a structured prompt + checklists) that turns 
 | [docs/poc-and-patches.md](docs/poc-and-patches.md) | Executable exploit + fix-patch delivery |
 | [docs/output-and-rigor.md](docs/output-and-rigor.md) | Severity, the Rule 5b gate, scope-gated loading, report format |
 | [docs/detection-response.md](docs/detection-response.md) | Post-incident hunting + incident workup (`/auditor:hunt`, `/auditor:respond`) |
+| [docs/permissions-and-isolation.md](docs/permissions-and-isolation.md) | What runs without asking and why that is safe, what still asks, isolated runs, `claude -p`, the risks that remain |
 
 ---
 
@@ -60,14 +61,14 @@ auditor-skill is a **skill file** (a structured prompt + checklists) that turns 
 | Language | Checklists | Items |
 |----------|-----------|-------|
 | Rust (Solana/Anchor) | 01-07 | 531 |
-| Rust (off-chain services) | 20 | 21 |
-| TypeScript / Node.js | 08-09 | 196 |
+| Rust (off-chain services) | 20 | 23 |
+| TypeScript / Node.js | 08-09 | 197 |
 | React / Next.js | 08, 10 | 148 |
 | Python | 14 | 82 |
 | Go / Java / Ruby / PHP | 15 | 88 |
-| AI / agent components | 19 | 35 |
-| **Always applied** (any repo) | 11-13, 16-18 | 409 |
-| **Total** | **20** | **1,446** |
+| AI / agent components | 19 | 39 |
+| **Always applied** (any repo) | 11-13, 16-18 | 415 |
+| **Total** | **20** | **1,459** |
 
 ---
 
@@ -75,7 +76,7 @@ auditor-skill is a **skill file** (a structured prompt + checklists) that turns 
 
 Install auditor-skill **outside any repository you audit**: the plugin (Option 1), or a user-level skill such as `install.sh ~/.claude/skills/auditor-skill`. A copy inside the audited repository resolves its scripts, tools and corpus from a tree that repository controls, and that repository's own `.claude/`, `.mcp.json` and `CLAUDE.md` are target-controlled too ([OUTPUT-RULES.md Rule 11e](OUTPUT-RULES.md#11e--bundled-paths)).
 
-**Upgrading from 7.5 or earlier.** If your copy sits inside a repository (the `install.sh` default, `.claude/skills/auditor-skill`), delete it (`rm -rf .claude/skills/auditor-skill`) and install a fresh copy outside: the plugin (Option 1), or Option 2 with the path `~/.claude/skills/auditor-skill`. Never move or update a copy you find inside a repository: its git config may have come with that repository. Plugin users get 7.6.0, with the new Trail of Bits pin, when they update the plugin.
+**Upgrading from 7.6.0 or earlier.** Through 7.6.0, `install.sh` without a path installed into the current directory's `.claude/skills/auditor-skill`; it now installs to `~/.claude/skills/auditor-skill`, and a run started next to such a copy notes it and leaves it alone. If your copy sits inside a repository, delete it (`rm -rf .claude/skills/auditor-skill`) and install a fresh copy outside: the plugin (Option 1), or Option 2. Never move or update a copy you find inside a repository: its git config may have come with that repository. Plugin users get 7.6.1 when they update the plugin.
 
 ### Option 1: Claude Code plugin marketplace (recommended)
 
@@ -88,12 +89,12 @@ Registers the marketplace and installs the `auditor` plugin — all 17 `/auditor
 
 ### Option 2: Install script
 
-Installs the skill and inits the tooling. Pass a path outside the repositories you audit; with no argument it installs into the current directory's `.claude/skills/auditor-skill`, so never run it bare inside a repository you are about to audit. It warns on stderr when the install directory is inside a git work tree. Re-running it with the same path installs a fresh clone there and moves the earlier install aside to `<path>.old-<timestamp>`, without running git in it. A run without a path never replaces anything, and stops if `.claude/skills/auditor-skill` already exists:
+Installs the skill and inits the tooling. With no argument it installs to `~/.claude/skills/auditor-skill`, a user-level skill, wherever you run it from; to install elsewhere, pass a path outside the repositories you audit. It warns on stderr when the install directory is inside a git work tree. Re-running it installs a fresh clone at the same path and moves the earlier install, without running git in it, to `$XDG_STATE_HOME/auditor-skill/backup-<timestamp>`, or `~/.local/state/auditor-skill/backup-<timestamp>` when `XDG_STATE_HOME` is unset or not an absolute path. That private directory must lie outside every skills directory, so that Claude Code does not load the old copy as a second skill: the run refuses a backup directory inside the install's parent directory, or one under a directory named `.claude`, `skills`, `commands` or `agents` in any letter case, on its path as given or with links resolved. The run prints the backup's path. Each upgrade keeps a full copy there, including anything built inside it such as the Rust tools' build output, and nothing removes old backups: delete them when you no longer need them. A symbolic link at the install path or at the backup directory is refused, never followed:
 
 ```bash
 # read it first (it's a security tool, after all):
 git clone https://github.com/solanabr/auditor-skill.git
-./auditor-skill/install.sh ~/.claude/skills/auditor-skill    # user-level, outside any audited repository
+./auditor-skill/install.sh ~/.claude/skills/auditor-skill    # user-level (also the default), outside any audited repository
 
 # one-liner (convenience), same target:
 curl -fsSL https://raw.githubusercontent.com/solanabr/auditor-skill/main/install.sh | bash -s -- ~/.claude/skills/auditor-skill
@@ -105,7 +106,7 @@ curl -fsSL https://raw.githubusercontent.com/solanabr/auditor-skill/main/install
 git clone https://github.com/solanabr/auditor-skill.git ~/.claude/skills/auditor-skill
 ```
 
-Claude Code auto-discovers user-level skills under `~/.claude/skills/`; invoke by asking your agent to "audit this repo using the auditor-skill" (use **Option 1** for the `/auditor:*` slash commands). For other agents (Cursor, Windsurf, Copilot, Codex), copy the folder anywhere the agent reads outside the repository you audit, and point it at its `SKILL.md`.
+Claude Code auto-discovers user-level skills under `~/.claude/skills/`; invoke by asking your agent to "audit this repo using the auditor-skill" (use **Option 1** for the `/auditor:*` slash commands; Claude Code 2.1.157 and later also loads this clone as the `auditor` plugin, commands included, unless managed settings block plugins saved there, with `strictPluginOnlyCustomization` or a `strictKnownMarketplaces` list without `skills-dir`, or an `auditor` plugin installed from a marketplace takes precedence). This is also Option 2's default path, so a later `install.sh` run without a path upgrades this clone: it installs a fresh clone and moves this one to Option 2's backup directory, without running git in it. For other agents (Cursor, Windsurf, Copilot, Codex), copy the folder anywhere the agent reads outside the repository you audit, and point it at its `SKILL.md`.
 
 ### Option 4: Feed files to the API directly
 
@@ -119,15 +120,22 @@ auditor-skill vendors **Trail of Bits** ([trailofbits/skills](https://github.com
 git submodule update --init --depth 1 -- vendor/trailofbits
 ```
 
-**Pinned at** [`82fe822`](https://github.com/trailofbits/skills/tree/82fe8226252622fa807643bdca1710901198553a) — trailofbits/skills `main` of 2026-09-28. Upstream publishes no tags or releases, so the pin is a commit, and it moves only after a reviewed bump ([CONTRIBUTING.md §5](CONTRIBUTING.md#5-tooling-changes)); CI fails if this line and the submodule disagree, and plugin installs receive a new pin with the next release. To read the pin of any checkout without initializing the submodule: `git ls-tree HEAD vendor/trailofbits`.
+**Pinned at** [`1f68e03`](https://github.com/trailofbits/skills/tree/1f68e03536f7980d4c0e6869596f708043a19443) — trailofbits/skills `main` of 2026-10-15. Upstream publishes no tags or releases, so the pin is a commit, and it moves only after a reviewed bump ([CONTRIBUTING.md §5](CONTRIBUTING.md#5-tooling-changes)); CI fails if this line and the submodule disagree, and plugin installs receive a new pin with the next release. To read the pin of any checkout without initializing the submodule: `git ls-tree HEAD vendor/trailofbits`.
 
 The native corpus works fully **without** it (it falls back to grep-based checks and notes where deeper tooling would run). With the submodule initialized, the auditor delegates to the vendored tools per [`references/orchestration/boundary-map.md`](references/orchestration/boundary-map.md). For the optional token-efficiency tools (`audit-scan` pre-scanner + `audit-mem` memory), build the Rust CLIs (`<auditor-skill root>` is where you installed auditor-skill):
 
 ```bash
-cd "<auditor-skill root>/tools/auditor-tools" && cargo build --release
+cd "<auditor-skill root>/tools/auditor-tools" && cargo build --release --locked
 ```
 
-The auditor runs them, the scripts and the Trail of Bits plugins by absolute path from the installation, never by a path relative to the project it audits ([OUTPUT-RULES.md Rule 11e](OUTPUT-RULES.md#11e--bundled-paths)). If the installation sits inside the repository under audit anyway (the `install.sh` default, `.claude/skills/auditor-skill`), the build runs inside that tree, where cargo and rustup read its `.cargo/config*` and `rust-toolchain*` from every parent directory: build there only in [Rule 11a](OUTPUT-RULES.md#rule-11-operating-safety) isolated mode, or delete that copy and install a fresh one outside (the plugin, or Option 2 with the path `~/.claude/skills/auditor-skill`) and build that one. Never move or update a copy you find inside a repository ([Installation](#installation)).
+Build them again after every update, with `cargo build --release --locked` in the same directory: the flows call them with a contract marker (`--contract=1`) that an older build refuses, and until then they go on as if the tools were absent. The auditor runs them, the scripts and the Trail of Bits plugins by absolute path from the installation, never by a path relative to the project it audits ([OUTPUT-RULES.md Rule 11e](OUTPUT-RULES.md#11e--bundled-paths)). If the installation sits inside the repository under audit anyway (such as `.claude/skills/auditor-skill`, where `install.sh` without a path installed through 7.6.0), the build runs inside that tree, where cargo and rustup read its `.cargo/config*` and `rust-toolchain*` from every parent directory: build there only in [Rule 11a](OUTPUT-RULES.md#rule-11-operating-safety) isolated mode, or delete that copy and install a fresh one outside (the plugin, or Option 2 with the path `~/.claude/skills/auditor-skill`) and build that one. Never move or update a copy you find inside a repository ([Installation](#installation)).
+
+### Permissions and isolation
+
+The `/auditor:*` commands run their bundled steps without asking: the working-tree check, run directories, read-only git, the Rust tools, and the runners that build and test the project in the execution mode you chose at intake. Each of these checks its own arguments, takes paths inside the working tree (the PoC build cache aside), and writes only into run directories, the `audit-mem` store and scratch directories outside the tree, besides the toolchain caches its downloads fill. Other calls ask, apart from Claude Code's own read-only commands and the file reads the commands pre-approve (Read, Grep and Glob, for any path). Two settings make a run smooth and safe, but for [one risk the first adds](docs/permissions-and-isolation.md#what-remains-a-risk), since its rules also let Claude start a flow by itself:
+
+- Add the `Skill(auditor:… *)` rules from [docs/permissions-and-isolation.md](docs/permissions-and-isolation.md#turns-and-resuming) to your user settings, `~/.claude/settings.json`, so a flow resumes after your reply without a prompt. They name no path.
+- For code you don't trust, choose isolated mode at intake, set `AUDITOR_EXEC_MODE=isolated`, and run in a container, a VM or Claude Code's sandbox. In native mode the project's builds and tests run on your machine without a prompt for each run.
 
 ---
 
@@ -190,18 +198,18 @@ auditor-skill/
 │   ├── 06-program-economic-logic.md        (92 items)
 │   ├── 07-program-opsec-governance.md      (87 items)
 │   ├── 08-typescript-safety.md             (64 items)
-│   ├── 09-backend-security.md             (132 items)
+│   ├── 09-backend-security.md             (133 items)
 │   ├── 10-frontend-security.md             (84 items)
-│   ├── 11-supply-chain.md                  (62 items)
+│   ├── 11-supply-chain.md                  (65 items)
 │   ├── 12-secrets-opsec.md                 (53 items)
 │   ├── 13-deployment-infrastructure.md     (96 items)
 │   ├── 14-python-safety.md                 (82 items)
 │   ├── 15-general-language-safety.md       (88 items)
 │   ├── 16-formal-verification-testing.md   (73 items)
-│   ├── 17-logging-monitoring-incident-response.md (65 items)
+│   ├── 17-logging-monitoring-incident-response.md (68 items)
 │   ├── 18-privacy-compliance-change-management.md (60 items)
-│   ├── 19-ai-agent-security.md (35 items) — AI agents on Solana
-│   └── 20-rust-offchain-services.md (21 items) — Off-chain Rust (geyser/indexers/keepers)
+│   ├── 19-ai-agent-security.md (39 items) — AI agents on Solana
+│   └── 20-rust-offchain-services.md (23 items) — Off-chain Rust (geyser/indexers/keepers)
 │
 ├── discovery/               ← File patterns and search commands
 │   ├── file-map.md          ← Maps checklists → target file patterns
@@ -231,23 +239,32 @@ auditor-skill/
 │   ├── context-builder · threat-modeler · vuln-hunter · economic-analyst
 │   └── peer-reviewer · audit-reporter · poc-engineer · patch-engineer · incident-responder
 │
-├── tools/auditor-tools/     ← Rust CLIs (cargo build --release)
+├── skills/
+│   └── dnr-analyze/         ← auditor:dnr-analyze: one D&R analysis phase, run as a fork of incident-responder
+│
+├── tools/auditor-tools/     ← Rust CLIs (cargo build --release --locked)
 │   ├── audit-scan           ← deterministic pre-scan → JSON risky-surface map (~$0)
-│   └── audit-mem            ← SQLite cross-audit memory (dedup · regression · FP-suppression)
+│   ├── audit-mem            ← SQLite cross-audit memory (dedup · regression · FP-suppression)
+│   └── audit-logs           ← the D&R analysis recipes as one offline binary (cargo build --release --locked)
 │
 ├── templates/               ← Output + deliverable templates
 │   ├── report-template.md   ← Internal item-by-item verdict report
 │   ├── audit-report.md      ← Client-facing findings report (no deploy guarantee)
+│   ├── re-audit.md          ← Fix-review record (RE-AUDIT.md), with each finding's PoC re-run
 │   ├── context-worksheet.md · instruction-worksheet.md · intake.md · threat-model.md
 │   ├── incident-report.md · response-plan.md · hunt-ledger.md
 │   ├── poc/                 ← exploit-harness crate skeleton + shared-test-utils
 │   └── patch/               ← patch + VERIFICATION templates
 │
 ├── docs/                    ← Usage guides (start at docs/README.md)
-├── scripts/                 ← report-to-pdf.sh, check-corpus.sh, tob-delta-review.sh + the no-attribution commit hook
-│   ├── dnr/                 ← detection & response recipes (gated RPC collector, program snapshot, corpus profile, log frames, balance deltas)
+├── scripts/                 ← preflight.sh, rundir.sh, git-ro.sh, rpc-read.sh, report-to-pdf.sh, the CI checks (check-*.sh), tob-delta-review.sh + the no-attribution commit hook
+│   ├── runner/              ← probe.sh, deps.sh, sast.sh, target.sh: toolchain probes, dependency audits, SAST, and builds and tests in the recorded execution mode
+│   ├── recipes/             ← lock-delta.sh, web3js-history.sh: the lockfile changes and known-bad releases in the git history, for the supply-chain checks
+│   ├── lib/                 ← confine.sh and isolation.sh, the checks and environment cleaning the entry points share
+│   ├── pdf/                 ← no-remote.lua, the pandoc filter report-to-pdf.sh renders with
+│   ├── dnr/                 ← detection & response recipes (gated RPC collector, program snapshot, corpus profile, log frames, balance deltas, jq-ro.sh)
 │   ├── threat-model/        ← collect.sh — the read-only threat-model bootstrap collector
-│   └── tests/               ← script self-tests (+ fixtures/gha/, workflows that are never executed)
+│   └── tests/               ← script self-tests (+ fixtures/gha/, workflows and a composite action that are never executed)
 ├── AGENTS.md                ← Agent-orchestration overview
 └── vendor/trailofbits/      ← Trail of Bits execution plugins (git submodule, pinned — see Installation)
 ```
@@ -279,7 +296,7 @@ The audit produces a structured markdown report with:
 1. **Executive Summary** — risk score (1-10), deploy/no-deploy verdict, severity distribution
 2. **Instruction Matrix** — every smart contract instruction mapped
 3. **State Model** — account structs, PDA seeds, relationships
-4. **Per-Item Verdicts** — every in-scope checklist item (up to 1,446) with `[PASS]`, `[FAIL-N]`, `[PARTIAL]`, or `[N/A]`
+4. **Per-Item Verdicts** — every in-scope checklist item (up to 1,459) with `[PASS]`, `[FAIL-N]`, `[PARTIAL]`, or `[N/A]`
 5. **Known Vectors Results** — each in-scope attack vector (up to 140) with explicit verdict and evidence
 6. **Findings** — deduplicated, severity-sorted
 7. **Attack Scenarios** — narrative exploitable paths
@@ -397,7 +414,7 @@ MIT — use it, fork it, improve it, sell services built on it. Attribution appr
 ## FAQ
 
 **Q: Does this replace a professional audit?**
-A: It covers more items than most paid audits (1,446 plus 140 known-vector checks vs typical 50-200), but an AI auditor cannot do everything a human can (social engineering assessment, business logic review requiring domain expertise, legal compliance opinions). Use this as a first pass, then hire humans for what it flags.
+A: It covers more items than most paid audits (1,459 plus 140 known-vector checks vs typical 50-200), but an AI auditor cannot do everything a human can (social engineering assessment, business logic review requiring domain expertise, legal compliance opinions). Use this as a first pass, then hire humans for what it flags.
 
 **Q: Which AI model should I use?**
 A: See [COSTS.md](COSTS.md). For maximum depth, use Opus 4 or o3. For best value, use Sonnet 4 or GPT-4.1. For CI/CD integration (fast, cheap), use Haiku or o4-mini.
@@ -406,7 +423,7 @@ A: See [COSTS.md](COSTS.md). For maximum depth, use Opus 4 or o3. For best value
 A: Depends on repo size and model. A 50K-line repo takes 60-90 minutes with Opus 4. See [COSTS.md](COSTS.md) for full estimates.
 
 **Q: Can I use this in CI/CD?**
-A: Yes — run the QUICK scope (known vectors grep scan) on every PR, and FULL scope on release branches. On a public repository the job posts pass/fail only — no finding counts: logs and uploaded artifacts are readable by any signed-in GitHub user, so finding details go to a private channel (OUTPUT-RULES Rule 11d).
+A: Yes — run the QUICK scope (known vectors grep scan) on every PR, and FULL scope on release branches. On a public repository the job posts pass/fail only — no finding counts: logs and uploaded artifacts are readable by any signed-in GitHub user, so finding details go to a private channel (OUTPUT-RULES Rule 11d). A CI job is a `claude -p` run: it denies every call that would ask. The QUICK scope builds nothing; a FULL run builds the project natively unless the job sets `AUDITOR_EXEC_MODE` (see [docs/permissions-and-isolation.md](docs/permissions-and-isolation.md#non-interactive-runs-claude--p)). Run it on a clean copy, with `--setting-sources user`: a pull request can carry `.claude/settings.json` hooks and a `.mcp.json` that `claude -p` runs when it starts.
 
 **Q: Can I use this for non-Solana projects?**
 A: Yes — checklists 08-18 are language-agnostic or cover Python/Go/Java/Ruby/PHP. Checklists 01-07 are Solana-specific.

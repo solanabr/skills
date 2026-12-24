@@ -22,26 +22,30 @@ cat package.json apps/backend/package.json apps/web/package.json | grep -E "\"@|
 
 **Step 2: Check for known compromised packages**
 ```
-# Check against known-bad list:
-grep -iE "axios@1\.14\.1|axios@0\.30\.4" package.json apps/*/package.json package-lock.json
-# Hijacked @solana/web3.js releases — exact pins and resolved versions in package-lock /
-# pnpm / yarn v1 + berry / bun; ranges such as "^1.95.7" do not match on their own:
-W3='web3\.js@(npm:)?1\.95\.(6|7)([^0-9]|$)|/web3\.js/-/web3\.js-1\.95\.(6|7)\.tgz|"@solana/web3\.js"[[:space:]]*:[[:space:]]*"=?1\.95\.(6|7)"'
-grep -rnE "$W3" --exclude-dir=node_modules --include='package.json' --include='package-lock.json' \
-  --include='pnpm-lock.yaml' --include='yarn.lock' --include='bun.lock' .
-# ...and anywhere in history (OUTPUT-RULES Rule 11c flags; --text because a committed .gitattributes can mark
-# lockfiles binary, which hides them from -G):
-GIT_NO_LAZY_FETCH=1 git --no-pager -c core.fsmonitor=false -c log.showSignature=false -c core.bigFileThreshold=512m \
-  log --all --oneline --text --no-textconv --no-ext-diff -G"$W3" -- '*lock*' '*package.json'
+# Known-bad releases: axios 1.14.1 / 0.30.4 and the hijacked @solana/web3.js 1.95.6 / 1.95.7. The first grep
+# finds exact pins and resolved versions in package.json, package-lock / npm-shrinkwrap, pnpm (lockfile v5 keys
+# too), yarn v1 + berry and bun, each followed by a character that is not a digit or at the end of a line; ranges such as "^1.95.7" do
+# not match on their own:
+grep -rnE --exclude-dir=node_modules --include='package.json' --include='package-lock.json' --include='npm-shrinkwrap.json' --include='pnpm-lock.yaml' --include='yarn.lock' --include='bun.lock' -e '(^|[^A-Za-z0-9_.-])axios[@/](npm:)?(1\.14\.1|0\.30\.4)([^0-9]|$)|/axios/-/axios-(1\.14\.1|0\.30\.4)\.tgz|"axios"[[:space:]]*:[[:space:]]*"=?(1\.14\.1|0\.30\.4)"' -e 'web3\.js[@/](npm:)?1\.95\.(6|7)([^0-9]|$)|/web3\.js/-/web3\.js-1\.95\.(6|7)\.tgz|"@solana/web3\.js"[[:space:]]*:[[:space:]]*"=?1\.95\.(6|7)"' .
+# A package-lock.json or npm-shrinkwrap.json written without "resolved" fields names the package only on the
+# entry's key line (or its "name" line, for an alias), with the version on a line below it:
+grep -rnE -A2 --exclude-dir=node_modules --include='package-lock.json' --include='npm-shrinkwrap.json' '"(([^"]*/)?node_modules/)?axios": [{]|"name": "axios"' . | grep -E '"version": "(1\.14\.1|0\.30\.4)"'
+grep -rnE -A2 --exclude-dir=node_modules --include='package-lock.json' --include='npm-shrinkwrap.json' '"([^"]*/)?@solana/web3\.js": [{]|"name": "@solana/web3\.js"' . | grep -E '"version": "1\.95\.(6|7)"'
+# ...and anywhere in history, both forms: every branch, merge commits (against their first parent) and the root
+# commit, through the read-only git of OUTPUT-RULES Rule 11c, with --text, because a committed .gitattributes can
+# mark lockfiles binary, which hides them from -G. Each form prints under its own heading:
+"<auditor-skill root>/scripts/recipes/web3js-history.sh"
 ```
-- ✅ PASS: Zero matches in the tree, and either zero matches in history or evidence that every key a build from that window loaded was rotated
-- ❌ FAIL: Compromised package version in the tree — CRITICAL; or a `@solana/web3.js` 1.95.6 / 1.95.7 hit in history with no evidence of rotation — every key a build containing it loaded is exposed: rotate it
-- ⚠️ INCONCLUSIVE (history part): a `fatal:` or `lazy fetching disabled` line means the checkout is a partial clone with incomplete history (OUTPUT-RULES Rule 11c); the history search did not run, so it is never a PASS
+- ✅ PASS: Zero matches in the tree, no `refused:` line, and either no line under either heading of `web3js-history.sh` or evidence that every key or credential a build from that window could read was rotated
+- ❌ FAIL: Compromised package version in the tree — CRITICAL; or a hit in history with no evidence of rotation — every key or credential a build containing it could read is exposed: rotate it
+- ⚠️ INCONCLUSIVE (history part): a `web3js-history: partial clone` or `web3js-history: shallow clone` line, a `refused:` line, or a `fatal:` line, means the history is incomplete or the step did not run (OUTPUT-RULES Rule 11c), so that part is never a PASS
 
 **Step 3: Run npm audit**
 ```
-# from a scratch dir OUTSIDE the target tree holding copies of package.json + the lockfile (OUTPUT-RULES Rule 11a)
-npm audit --omit=dev 2>/dev/null | tail -20
+# on copies of package.json and its lockfile, outside the target tree (OUTPUT-RULES Rule 11a); dev dependencies
+# are audited too, since a malicious one runs its install scripts like any other. The report is in the file the
+# last line names
+"<auditor-skill root>/scripts/runner/deps.sh" npm-audit --run audit_<n> --manifest package.json --manifest package-lock.json
 ```
 - ✅ PASS: Zero vulnerabilities, or only low/informational
 - ⚠️ PARTIAL: Moderate vulnerabilities
@@ -49,8 +53,8 @@ npm audit --omit=dev 2>/dev/null | tail -20
 
 **Step 4: Check package publish dates (14-day quarantine)**
 ```
-# For recently added packages, verify they're not brand-new (run outside the target tree, Rule 11a):
-npm info @anchor-lang/core time --json 2>/dev/null | tail -5
+# For recently added packages, verify they're not brand-new: the publish time of each version
+"<auditor-skill root>/scripts/runner/deps.sh" npm-time --run audit_<n> @anchor-lang/core
 ```
 - ✅ PASS: All packages' installed versions are >14 days old
 - ❌ FAIL: Package version published <14 days ago

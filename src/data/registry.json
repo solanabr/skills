@@ -7240,6 +7240,50 @@
       ]
     },
     {
+      "id": "bitpont",
+      "repo": "bitpont/agent-skills",
+      "displayName": "Bitpont Solana Quote",
+      "vendor": "Bitpont",
+      "type": "vendor",
+      "categories": [
+        "defi",
+        "trading"
+      ],
+      "blurb": "Check a SOL to USDC quote against a target amount. Verify both mainnet mints, the minimum output after slippage and the quoted fee before wallet review. The preview needs no wallet or API key.",
+      "homepage": "https://www.bitpont.com/developers/",
+      "url": "https://github.com/bitpont/agent-skills",
+      "install": "npx skills add bitpont/agent-skills --skill bitpont-solana-quote",
+      "stars": 0,
+      "pushedAt": "2026-12-20",
+      "commitSha": "7b328a119caeb6d4acb2e1f7d25ba4046b374caa",
+      "license": null,
+      "description": "Read-only agent skills for Bitpont GMX open interest and bridge tool discovery.",
+      "skillCount": 1,
+      "highlightsOnly": false,
+      "skills": [
+        {
+          "name": "bitpont-solana-quote",
+          "description": "Preview a SOL to USDC swap on Solana with Bitpont. Check the output mint, minimum received and quoted fee against a USDC target before wallet review.",
+          "category": "defi",
+          "url": "https://github.com/bitpont/agent-skills/tree/7b328a119caeb6d4acb2e1f7d25ba4046b374caa/skills/bitpont-solana-quote",
+          "multiFile": false,
+          "hosted": false,
+          "dir": "skills/bitpont-solana-quote",
+          "slug": "bitpont-solana-quote",
+          "bytes": 5545,
+          "words": 764,
+          "files": [],
+          "commitSha": "7b328a119caeb6d4acb2e1f7d25ba4046b374caa",
+          "commitDate": "2026-12-20T15:57:14Z",
+          "lastAuthor": "bitpont",
+          "blobSha": "fa79660b74ddde80402196f7c95b49ff2f01ad17"
+        }
+      ],
+      "logo": null,
+      "commitDate": "2026-12-20T15:57:14Z",
+      "pinnedAt": "2026-12-20T16:33:10.034Z"
+    },
+    {
       "id": "dflow",
       "repo": "DFlowProtocol/dflow_phantom-connect-skill",
       "displayName": "DFlow × Phantom Skill",

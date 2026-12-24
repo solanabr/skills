@@ -66,6 +66,7 @@ const SKILL_PATHS = {
     ],
   },
   "helius-labs/core-ai": { include: [/^helius-skills\//], exclude: [] },
+  "bitpont/agent-skills": { include: [/^skills\/bitpont-solana-quote\/SKILL\.md$/], exclude: [] },
   "jup-ag/agent-skills": { include: [/^skills\//], exclude: [] },
   "metaplex-foundation/skill": { include: [/^skills\//], exclude: [] },
   "solana-mobile/solana-mobile-dev-skill": { include: [/^/], exclude: [] },
